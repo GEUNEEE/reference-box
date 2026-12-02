@@ -12906,6 +12906,31 @@
         "deleted": "2026-11-27T16:23:44.069Z",
         "url": "2026-11-27T16:23:44.069Z"
       }
+    },
+    {
+      "id": "4e1bb23625968ca5",
+      "url": "https://www.instagram.com/p/DgCmAWqPjwx/",
+      "platform": "instagram",
+      "embedId": "DgCmAWqPjwx",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox",
+      "rating": 0,
+      "addedBy": "눈길",
+      "addedAt": "2026-12-02T04:22:08.998Z",
+      "updatedAt": "2026-12-02T04:22:08.998Z",
+      "ft": {
+        "title": "2026-12-02T04:22:08.998Z",
+        "memo": "2026-12-02T04:22:08.998Z",
+        "needs": "2026-12-02T04:22:08.998Z",
+        "types": "2026-12-02T04:22:08.998Z",
+        "status": "2026-12-02T04:22:08.998Z",
+        "rating": "2026-12-02T04:22:08.998Z",
+        "deleted": "2026-12-02T04:22:08.998Z",
+        "url": "2026-12-02T04:22:08.998Z"
+      }
     }
   ],
   "accounts": [
