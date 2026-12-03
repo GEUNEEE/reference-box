@@ -12880,7 +12880,17 @@
       "needs": [],
       "types": [],
       "status": "inbox",
-      "rating": 0
+      "rating": 0,
+      "ft": {
+        "title": "2026-11-12T03:39:03.399Z",
+        "memo": "2026-11-12T03:39:03.399Z",
+        "needs": "2026-11-12T03:39:03.399Z",
+        "types": "2026-11-12T03:39:03.399Z",
+        "status": "2026-11-12T03:39:03.399Z",
+        "rating": "2026-11-12T03:39:03.399Z",
+        "deleted": "2026-11-12T03:39:03.399Z",
+        "url": "2026-11-12T03:39:03.399Z"
+      }
     },
     {
       "id": "f40029c5fafed553",
@@ -12933,6 +12943,7 @@
       }
     }
   ],
+  "deletedTags": {},
   "accounts": [
     {
       "id": "눈길",
@@ -13424,7 +13435,6 @@
       "d": "1개"
     }
   ],
-  "deletedTags": {},
   "vault": {
     "gh": "VDBCVmZUSGpZMlYyVjRVU2w0dE11MnhtTFh3NW90djRQMGZmYVpZSXp2WUkxdWtTVEQ3cEtDbjI3eXlfQnVWUFNXekZ0dkNiMElZUERNNUExMV90YXBfYnVodGln",
     "repo": "GEUNEEE/reference-box",
