@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T22:20:02Z",
+ "generatedAt": "2026-12-04T22:20:01Z",
  "criteria": {
   "abs_views": 100000,
   "ratio_x": 5.0,
@@ -23,7 +23,7 @@
    "comments": 14,
    "shares": 238,
    "postedAt": "2026-11-28T05:21:00.000Z",
-   "ageHours": 137,
+   "ageHours": 161,
    "region": "domestic",
    "flags": [
     "abs",
@@ -52,7 +52,7 @@
    "comments": 5,
    "shares": 64,
    "postedAt": "2026-11-09T08:41:31.000Z",
-   "ageHours": 590,
+   "ageHours": 614,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -80,7 +80,7 @@
    "comments": 385,
    "shares": 5608,
    "postedAt": "2026-10-14T08:14:32.000Z",
-   "ageHours": 1214,
+   "ageHours": 1238,
    "region": "global",
    "flags": [
     "abs",
@@ -109,7 +109,7 @@
    "comments": 12,
    "shares": 68,
    "postedAt": "2026-10-09T04:31:17.000Z",
-   "ageHours": 1338,
+   "ageHours": 1362,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -137,7 +137,7 @@
    "comments": 495,
    "shares": 12100,
    "postedAt": "2026-09-29T12:22:16.000Z",
-   "ageHours": 1570,
+   "ageHours": 1594,
    "region": "global",
    "flags": [
     "abs",
@@ -166,7 +166,7 @@
    "comments": 383,
    "shares": 16200,
    "postedAt": "2026-08-30T09:21:36.000Z",
-   "ageHours": 2293,
+   "ageHours": 2317,
    "region": "domestic",
    "flags": [
     "abs",
@@ -195,7 +195,7 @@
    "comments": 3008,
    "shares": 11600,
    "postedAt": "2026-11-13T14:26:39.000Z",
-   "ageHours": 488,
+   "ageHours": 512,
    "region": "global",
    "flags": [
     "abs",
@@ -224,7 +224,7 @@
    "comments": 591,
    "shares": 1761,
    "postedAt": "2026-10-20T11:12:25.000Z",
-   "ageHours": 1067,
+   "ageHours": 1091,
    "region": "domestic",
    "flags": [
     "abs"
@@ -252,7 +252,7 @@
    "comments": 605,
    "shares": 3951,
    "postedAt": "2026-10-07T11:05:36.000Z",
-   "ageHours": 1379,
+   "ageHours": 1403,
    "region": "domestic",
    "flags": [
     "abs"
@@ -280,7 +280,7 @@
    "comments": 341,
    "shares": 188,
    "postedAt": "2026-10-13T01:25:40.000Z",
-   "ageHours": 1245,
+   "ageHours": 1269,
    "region": "domestic",
    "flags": [
     "abs",
@@ -309,7 +309,7 @@
    "comments": 86,
    "shares": 1674,
    "postedAt": "2026-10-14T07:14:19.000Z",
-   "ageHours": 1215,
+   "ageHours": 1239,
    "region": "domestic",
    "flags": [
     "abs",
@@ -326,6 +326,35 @@
    "firstSeen": "2026-10-26"
   },
   {
+   "key": "tiktok:7712107913615117588",
+   "platform": "tiktok",
+   "embedId": "7712107913615117588",
+   "url": "https://www.tiktok.com/@eoyne_/video/7712107913615117588",
+   "title": "요청 백만번 온 정착 메이크업 튜토리얼🥹 #makeup #makeuptutorial #メイク #메이크업 #무쌍 <제품정보> 렌즈 - MIUSOU",
+   "author": "eoyne_",
+   "followers": 8643,
+   "views": 323300,
+   "likes": 75700,
+   "comments": 108,
+   "shares": 2119,
+   "postedAt": "2026-11-25T13:57:33.000Z",
+   "ageHours": 224,
+   "region": "domestic",
+   "flags": [
+    "abs",
+    "ratio"
+   ],
+   "ratio": 37.4,
+   "medianX": null,
+   "tier": "🔥🔥",
+   "score": 29.1,
+   "source": "tiktok:메이크업",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o86tGF9IEIoIAnDecGfeiqXAj8RKWD4LDCZVCG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796594400&x-signature=kapQ8ikicCiD1Vl8B%2FND4WwwjvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "firstSeen": "2026-12-01"
+  },
+  {
    "key": "tiktok:7684293190479940884",
    "platform": "tiktok",
    "embedId": "7684293190479940884",
@@ -338,7 +367,7 @@
    "comments": 17,
    "shares": 103,
    "postedAt": "2026-09-11T15:02:13.000Z",
-   "ageHours": 1999,
+   "ageHours": 2023,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -366,7 +395,7 @@
    "comments": 95,
    "shares": 472,
    "postedAt": "2026-10-01T11:34:29.000Z",
-   "ageHours": 1523,
+   "ageHours": 1547,
    "region": "domestic",
    "flags": [
     "abs",
@@ -395,7 +424,7 @@
    "comments": 72,
    "shares": 237,
    "postedAt": "2026-11-05T06:31:48.000Z",
-   "ageHours": 688,
+   "ageHours": 712,
    "region": "domestic",
    "flags": [
     "abs",
@@ -424,7 +453,7 @@
    "comments": 257,
    "shares": 488,
    "postedAt": "2026-09-24T03:15:26.000Z",
-   "ageHours": 1699,
+   "ageHours": 1723,
    "region": "domestic",
    "flags": [
     "abs"
@@ -452,7 +481,7 @@
    "comments": 41,
    "shares": 1901,
    "postedAt": "2026-10-05T09:11:57.000Z",
-   "ageHours": 1429,
+   "ageHours": 1453,
    "region": "domestic",
    "flags": [
     "abs"
@@ -480,7 +509,7 @@
    "comments": 167,
    "shares": 814,
    "postedAt": "2026-10-11T11:12:53.000Z",
-   "ageHours": 1283,
+   "ageHours": 1307,
    "region": "domestic",
    "flags": [
     "abs"
@@ -508,7 +537,7 @@
    "comments": 225,
    "shares": 1044,
    "postedAt": "2026-10-23T10:09:35.000Z",
-   "ageHours": 996,
+   "ageHours": 1020,
    "region": "domestic",
    "flags": [
     "abs"
@@ -524,35 +553,6 @@
    "firstSeen": "2026-11-16"
   },
   {
-   "key": "tiktok:7712107913615117588",
-   "platform": "tiktok",
-   "embedId": "7712107913615117588",
-   "url": "https://www.tiktok.com/@eoyne_/video/7712107913615117588",
-   "title": "요청 백만번 온 정착 메이크업 튜토리얼🥹 #makeup #makeuptutorial #メイク #메이크업 #무쌍 <제품정보> 렌즈 - MIUSOU",
-   "author": "eoyne_",
-   "followers": 7845,
-   "views": 138200,
-   "likes": 25500,
-   "comments": 61,
-   "shares": 563,
-   "postedAt": "2026-11-25T13:57:33.000Z",
-   "ageHours": 200,
-   "region": "domestic",
-   "flags": [
-    "abs",
-    "ratio"
-   ],
-   "ratio": 17.6,
-   "medianX": null,
-   "tier": "🔥🔥",
-   "score": 18.2,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o86tGF9IEIoIAnDecGfeiqXAj8RKWD4LDCZVCG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796248800&x-signature=xkEzYlWAxGY0l91OwGWmBISE5gU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "firstSeen": "2026-12-01"
-  },
-  {
    "key": "tiktok:7697185788886322452",
    "platform": "tiktok",
    "embedId": "7697185788886322452",
@@ -565,7 +565,7 @@
    "comments": 56,
    "shares": 108,
    "postedAt": "2026-10-16T08:52:10.000Z",
-   "ageHours": 1165,
+   "ageHours": 1189,
    "region": "domestic",
    "flags": [
     "abs"
@@ -593,7 +593,7 @@
    "comments": 357,
    "shares": 78,
    "postedAt": "2026-10-13T12:47:43.000Z",
-   "ageHours": 1234,
+   "ageHours": 1258,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -621,7 +621,7 @@
    "comments": 176,
    "shares": 9,
    "postedAt": "2026-10-31T05:29:36.000Z",
-   "ageHours": 809,
+   "ageHours": 833,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -649,7 +649,7 @@
    "comments": 585,
    "shares": 4680,
    "postedAt": "2026-11-22T06:22:30.000Z",
-   "ageHours": 280,
+   "ageHours": 304,
    "region": "domestic",
    "flags": [
     "abs"
@@ -677,7 +677,7 @@
    "comments": 480,
    "shares": 4161,
    "postedAt": "2026-11-22T06:31:09.000Z",
-   "ageHours": 280,
+   "ageHours": 304,
    "region": "domestic",
    "flags": [
     "abs"
@@ -705,7 +705,7 @@
    "comments": 14,
    "shares": 60,
    "postedAt": "2026-11-26T13:12:52.000Z",
-   "ageHours": 177,
+   "ageHours": 201,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -733,7 +733,7 @@
    "comments": 35,
    "shares": 171,
    "postedAt": "2026-10-18T10:35:25.000Z",
-   "ageHours": 1116,
+   "ageHours": 1140,
    "region": "domestic",
    "flags": [
     "abs"
@@ -749,6 +749,35 @@
    "firstSeen": "2026-10-20"
   },
   {
+   "key": "tiktok:7704656593555606792",
+   "platform": "tiktok",
+   "embedId": "7704656593555606792",
+   "url": "https://www.tiktok.com/@euteamuuo/video/7704656593555606792",
+   "title": "세림의 철칙 한세림 메이크업 튜토리얼 #메이크업 #makeup #makeuptutorial #추천 #trend",
+   "author": "euteamuuo",
+   "followers": 17800,
+   "views": 105800,
+   "likes": 6649,
+   "comments": 36,
+   "shares": 138,
+   "postedAt": "2026-11-05T12:02:38.000Z",
+   "ageHours": 706,
+   "region": "domestic",
+   "flags": [
+    "abs",
+    "ratio"
+   ],
+   "ratio": 5.9,
+   "medianX": null,
+   "tier": "🔥🔥",
+   "score": 2.5,
+   "source": "tiktok:메이크업",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oseRg7EDHAxaysUFEPBccFgEDfAzFBA1MCAqHI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796594400&x-signature=TP3ecaBKgXwoLj4WppslZvH1wE0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "firstSeen": "2026-11-13"
+  },
+  {
    "key": "tiktok:7702090931092196629",
    "platform": "tiktok",
    "embedId": "7702090931092196629",
@@ -761,7 +790,7 @@
    "comments": 27,
    "shares": 227,
    "postedAt": "2026-10-29T14:06:35.000Z",
-   "ageHours": 848,
+   "ageHours": 872,
    "region": "domestic",
    "flags": [
     "abs"
@@ -789,7 +818,7 @@
    "comments": 12,
    "shares": 19,
    "postedAt": "2026-10-04T09:12:27.000Z",
-   "ageHours": 1453,
+   "ageHours": 1477,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -817,7 +846,7 @@
    "comments": 80,
    "shares": 426,
    "postedAt": "2026-10-21T10:13:47.000Z",
-   "ageHours": 1044,
+   "ageHours": 1068,
    "region": "domestic",
    "flags": [
     "abs"
