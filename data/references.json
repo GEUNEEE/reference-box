@@ -13559,6 +13559,21 @@
         "url": "2026-12-06T09:29:48.000Z"
       },
       "ads": []
+    },
+    {
+      "id": "1a24f17e390cz4pe",
+      "url": "https://www.youtube.com/shorts/4Qo3RHDS0q0",
+      "platform": "youtube",
+      "embedId": "4Qo3RHDS0q0",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox",
+      "rating": 0,
+      "addedBy": "눈길",
+      "addedAt": "2026-12-07T06:01:35.000Z",
+      "updatedAt": "2026-12-07T06:01:35.000Z"
     }
   ],
   "deletedTags": {},
