@@ -85,8 +85,17 @@ main{padding:12px 16px;display:grid;gap:14px;grid-template-columns:repeat(auto-f
 .vbtn{flex:1;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:8px 10px;font-weight:700;font-size:13px}
 .vbtn.ghost{background:var(--panel2);color:var(--sub);border:1px solid var(--line);flex:0 0 auto}
 .vbtn:disabled{opacity:.5}
-.b-inbox{background:#2d3646;color:#9fb4d8}.b-reviewed{background:#1e3d33;color:#5fd8ab}.b-selected{background:#3c2b52;color:#d0a5ff}.b-rejected{background:#43272b;color:#e59a9a}
+.b-inbox{background:#2d3646;color:#9fb4d8}.b-produced{background:#173a4a;color:#6fd3ff}.b-reviewed{background:#1e3d33;color:#5fd8ab}.b-selected{background:#3c2b52;color:#d0a5ff}.b-rejected{background:#43272b;color:#e59a9a}
 
+.perf{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:12px;line-height:1.65;color:#c9cfdb}
+.perf .ph{display:flex;align-items:center;gap:6px;font-weight:800;font-size:12.5px;margin-bottom:3px}
+.perf .pn{color:var(--sub);font-size:11.5px}
+.perf .pg{display:grid;grid-template-columns:1fr 1fr;gap:1px 10px}
+.perf .pg b{color:var(--text)}
+.v-good{color:#5fd8ab}.v-mid{color:#f0b64a}.v-bad{color:#e59a9a}.v-none{color:var(--sub)}
+.adrow{display:flex;gap:8px;align-items:flex-start;padding:7px 4px;border-bottom:1px solid var(--line);font-size:12.5px;cursor:pointer}
+.adrow input{width:auto;margin-top:3px}
+.adrow .am{color:var(--sub);font-size:11.5px}
 .fab{position:fixed;right:18px;bottom:18px;z-index:30;background:var(--accent);color:#fff;width:56px;height:56px;border-radius:50%;font-size:26px;font-weight:700;box-shadow:0 6px 20px rgba(91,140,255,.45)}
 
 .bulkbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);border-top:1px solid var(--accent);padding:10px 14px;display:none;gap:8px;align-items:center;flex-wrap:wrap}
@@ -173,6 +182,8 @@ table.stats .hot{color:var(--accent);font-weight:800}
       <option value="new">등록 최신순</option>
       <option value="old">등록 오래된순</option>
       <option value="star">별점 높은순</option>
+      <option value="perf">광고 성과 좋은순</option>
+      <option value="spend">광고비 많은순</option>
     </select>
     <select id="prevSel">
       <option value="auto">미리보기 자동</option>
@@ -193,6 +204,7 @@ table.stats .hot{color:var(--accent);font-weight:800}
     <option value="inbox">📥 수집됨</option>
     <option value="reviewed">✅ 검수완료</option>
     <option value="selected">⭐ 선정</option>
+    <option value="produced">🎬 제작완료</option>
     <option value="rejected">🗑 제외</option>
   </select>
   <select id="bulkNeed"><option value="">＋욕구 태그…</option></select>
@@ -219,6 +231,7 @@ table.stats .hot{color:var(--accent);font-weight:800}
       <option value="inbox">📥 수집됨 (검수 전)</option>
       <option value="reviewed">✅ 검수완료</option>
       <option value="selected">⭐ 선정</option>
+      <option value="produced">🎬 제작완료</option>
       <option value="rejected">🗑 제외</option>
     </select>
   </div>
@@ -226,6 +239,23 @@ table.stats .hot{color:var(--accent);font-weight:800}
     <button class="btn-d" id="aDelete" style="display:none">삭제</button>
     <button class="btn-g" data-close>취소</button>
     <button class="btn-p" id="aSave">저장</button>
+  </div>
+</div></div>
+
+<!-- 광고 연결 모달 (제작완료) -->
+<div class="modal" id="mAds"><div class="sheet">
+  <h2>🎬 만든 소재 · 광고 연결 <button class="x" data-close>✕</button></h2>
+  <div class="frow"><label>이 레퍼런스로 만든 것 (파일명·폴더·링크)</label>
+    <input id="adNote" placeholder="예: 251203_스팟멜트_어린이집 선생님 선물 v3"></div>
+  <div class="frow"><label>광고 이름에 들어간 말로 자동 연결 (쉼표로 여러 개)</label>
+    <input id="adKw" placeholder="예: 어린이집, 선생님 선물">
+    <div class="hint">이 말이 이름에 들어간 광고는 앞으로 새로 만들어도 자동으로 합산돼요. 아래 목록에서 직접 골라도 됩니다.</div></div>
+  <div class="frow"><label>메타 광고 목록 <span id="adMeta" style="font-weight:500"></span></label>
+    <input id="adQ" type="search" placeholder="광고 이름·캠페인 검색" style="margin-bottom:6px">
+    <div id="adList" style="max-height:320px;overflow-y:auto"></div></div>
+  <div class="mfoot">
+    <button class="btn-g" data-close>취소</button>
+    <button class="btn-p" id="adSave">저장</button>
   </div>
 </div></div>
 
@@ -376,7 +406,7 @@ const DEFAULT_DATA = {
   },
   items: []
 };
-const STATUS = {inbox:"📥 수집됨", reviewed:"✅ 검수완료", selected:"⭐ 선정", rejected:"🗑 제외"};
+const STATUS = {inbox:"📥 수집됨", reviewed:"✅ 검수완료", selected:"⭐ 선정", produced:"🎬 제작완료", rejected:"🗑 제외"};
 const LS_DATA="refbox_data", LS_CONF="refbox_conf";
 const TOMB_DAYS = 30;
 
@@ -398,7 +428,7 @@ function load(){
   d.version = 2;
   d.tagGroups = d.tagGroups || structuredClone(DEFAULT_DATA.tagGroups);
   d.tagGroups.needs = d.tagGroups.needs||[]; d.tagGroups.types = d.tagGroups.types||[];
-  d.items.forEach(i=>{ i.needs=i.needs||[]; i.types=i.types||[]; i.updatedAt=i.updatedAt||i.addedAt; if(i.rating==null) i.rating=i.star?5:0; });
+  d.items.forEach(i=>{ i.needs=i.needs||[]; i.types=i.types||[]; i.ads=i.ads||[]; i.updatedAt=i.updatedAt||i.addedAt; if(i.rating==null) i.rating=i.star?5:0; });
   d.accounts=d.accounts||[]; d.logs=d.logs||[];
   d.viralHidden = d.viralHidden || {};
   // 오래된 톰스톤(삭제 기록) 정리
@@ -420,7 +450,7 @@ function toast(msg){ const t=document.getElementById("toast"); t.textContent=msg
 function esc(s){ return (s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
 function now(){ return new Date().toISOString(); }
 /* 필드 단위 타임스탬프: 같은 카드를 두 사람이 만져도 서로 다른 필드는 덮어쓰지 않음 */
-const MERGE_FIELDS=["title","memo","needs","types","status","rating","deleted","url"];
+const MERGE_FIELDS=["title","memo","needs","types","status","rating","deleted","url","ads","prodNote"];
 function touch(it,...fields){ const t=now(); it.updatedAt=t; it.ft=it.ft||{}; fields.forEach(f=>{ it.ft[f]=t; }); }
 function ftOf(it,f){ return it.ft ? (it.ft[f]||"") : (it.updatedAt || it.addedAt || ""); } // ft 있으면 필드별, 없으면(구버전) 항목 시각
 function isEmptyVal(v){ return v==null || v==="" || v===false || v===0 || (Array.isArray(v)&&v.length===0); }
@@ -532,6 +562,11 @@ function visibleItems(){
   );
   arr.sort((a,b)=>{
     if(filter.sort==="star" && (b.rating||0)!==(a.rating||0)) return (b.rating||0)-(a.rating||0);
+    if(filter.sort==="perf"||filter.sort==="spend"){
+      const pa=perfOf(a), pb=perfOf(b);
+      const k = filter.sort==="spend" ? (p=>p.life.spend) : (p=>p.score);
+      if(k(pb)!==k(pa)) return k(pb)-k(pa);
+    }
     return filter.sort==="old" ? a.addedAt.localeCompare(b.addedAt) : b.addedAt.localeCompare(a.addedAt);
   });
   return arr;
@@ -680,12 +715,14 @@ function renderGrid(){
         ${i.types.map(t=>`<span class="t type">${esc(t)}</span>`).join("")}
         <span class="t addtag" data-tagpick="${i.id}">＋ 태그</span>
       </div>
+      ${(i.status==="produced"||(i.ads||[]).length)?perfHtml(i):""}
       <div class="rating">${[1,2,3,4,5].map(n=>`<span class="${(i.rating||0)>=n?'on':''}" data-rate="${i.id}" data-n="${n}">★</span>`).join("")}</div>
       <div class="cfoot">
         <select data-status="${i.id}">
           ${Object.entries(STATUS).map(([k,v])=>`<option value="${k}" ${i.status===k?"selected":""}>${v}</option>`).join("")}
         </select>
         <span style="margin-left:auto"></span>
+        ${i.status==="produced"?`<button class="iconb" data-adlink="${i.id}" title="만든 소재·광고 연결">📢</button>`:""}
         ${canDelete()?`<button class="iconb" data-carddel="${i.id}" title="삭제">🗑</button>`:""}
         <button class="iconb" data-open="${esc(i.url)}" title="원본 열기">↗</button>
         <button class="iconb" data-edit="${i.id}" title="수정">✏️</button>
@@ -712,8 +749,10 @@ function renderGrid(){
     it.status=el.value; touch(it,"status");
     addLog("상태변경",(it.title||it.embedId||"").slice(0,30)+" → "+STATUS[el.value]);
     persist(); toast("상태 변경: "+STATUS[el.value]);
+    if(el.value==="produced") openAdLink(it.id);
   });
   grid.querySelectorAll("[data-tagpick]").forEach(el=>el.onclick=()=>openTagPick(el.dataset.tagpick));
+  grid.querySelectorAll("[data-adlink]").forEach(el=>el.onclick=()=>openAdLink(el.dataset.adlink));
   grid.querySelectorAll("[data-tedit]").forEach(el=>{
     el.onkeydown=e=>{ if(e.key==="Enter"){ e.preventDefault(); el.blur(); } };
     el.onchange=()=>{
@@ -927,6 +966,141 @@ document.getElementById("tNeedsIn").onkeydown=e=>{if(e.key==="Enter")addTag("nee
 document.getElementById("tTypesIn").onkeydown=e=>{if(e.key==="Enter")addTag("types","tTypesIn")};
 document.getElementById("btnTags").onclick=()=>{renderTagMan();document.getElementById("mTags").classList.add("open");};
 
+/* ====================== 🎬 제작완료 → 메타 광고 성과 연동 (data/ad_perf.json, 암호화) ======================
+   카드의 ads[] : 숫자만 있으면 광고 ID, 아니면 "광고 이름에 들어간 말"(새 광고도 자동 합산)
+   ad_perf.json 은 scripts/ad_perf_build.py 가 만들고, 키는 vault.adk (공개 저장소라 숫자를 평문으로 안 올림) */
+const ADPERF_PATH="data/ad_perf.json";
+let adPerf={ads:[], generatedAt:"", breakevenCpa:29000, recentDays:14};
+let adPerfBusy=false, adPerfErr="";
+async function fetchAdPerf(){
+  if(adPerfBusy) return;
+  const k=state.vault&&state.vault.adk; if(!k){ adPerfErr="키 없음"; return; }
+  adPerfBusy=true;
+  try{
+    const repo=effRepo();
+    const url = repo ? `https://raw.githubusercontent.com/${repo}/${conf.branch||"main"}/${ADPERF_PATH}?t=`+Date.now() : ADPERF_PATH+"?t="+Date.now();
+    const r=await fetch(url); if(!r.ok){ adPerfErr="성과 파일 없음"; return; }
+    const j=await r.json();
+    if(j.generatedAt===adPerf.generatedAt) return;
+    const raw=Uint8Array.from(atob(k.split("").reverse().join("")),c=>c.charCodeAt(0));
+    const key=await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+    const b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+    const pt=await crypto.subtle.decrypt({name:"AES-GCM", iv:b(j.iv)}, key, b(j.data));
+    adPerf=JSON.parse(new TextDecoder().decode(pt)); adPerfErr="";
+    if(me()) renderGrid();
+  }catch(e){ adPerfErr="성과 불러오기 실패"; }
+  finally{ adPerfBusy=false; }
+}
+const isAdId=s=>/^\d{10,}$/.test(s);
+function adsFor(it){
+  const keys=(it.ads||[]).map(s=>String(s).trim()).filter(Boolean); if(!keys.length) return [];
+  const ids=new Set(keys.filter(isAdId)), kws=keys.filter(s=>!isAdId(s)).map(s=>s.toLowerCase());
+  return adPerf.ads.filter(a=>ids.has(a.id) || kws.some(w=>(a.name||"").toLowerCase().includes(w)));
+}
+function sumM(list,f){ const o={spend:0,imp:0,clicks:0,purch:0,rev:0}; list.forEach(a=>{ for(const k in o) o[k]+=(a[f]&&a[f][k])||0; }); return o; }
+function won(n){ return "₩"+Math.round(n||0).toLocaleString("ko-KR"); }
+/* 판정: 손익분기 CPA(구매 1건당 광고비) 기준. 짧은 기간만 보고 끄라는 뜻이 아님 — 누적 숫자 */
+function verdict(m, be){
+  if(!m.spend) return {t:"아직 집행 기록 없음", c:"v-none", s:-1};
+  const cpa = m.purch? m.spend/m.purch : Infinity;
+  if(!m.purch) return m.spend<be ? {t:"⚪ 아직 판단하기 일러요 (광고비 "+won(m.spend)+")", c:"v-none", s:0}
+                                 : {t:"🔴 구매 0건", c:"v-bad", s:0.1};
+  if(cpa<=be) return {t:"🟢 수익 (손익분기 안)", c:"v-good", s:3+be/cpa};
+  if(cpa<=be*1.5) return {t:"🟡 손익분기 근처", c:"v-mid", s:2+be/cpa};
+  return {t:"🔴 적자", c:"v-bad", s:1+be/cpa};
+}
+function perfOf(it){
+  const list=adsFor(it), life=sumM(list,"life"), recent=sumM(list,"recent");
+  const v=verdict(life, adPerf.breakevenCpa||29000);
+  return {list, life, recent, v, score: (it.ads||[]).length? v.s : -2};
+}
+function perfHtml(it){
+  if(!(it.ads||[]).length){
+    return `<div class="perf"><div class="ph">🎬 제작완료 <span class="v-none" style="font-weight:600">· 광고 연결 안 됨</span></div>
+      ${it.prodNote?`<div class="pn">만든 것: ${esc(it.prodNote)}</div>`:""}
+      <div class="pn">광고를 돌렸다면 📢 버튼으로 연결하면 성과가 붙어요</div></div>`;
+  }
+  if(!adPerf.ads.length) return `<div class="perf"><div class="ph">🎬 광고 성과</div><div class="pn">${adPerfErr||"불러오는 중…"}</div></div>`;
+  const p=perfOf(it), L=p.life, R=p.recent;
+  if(!p.list.length) return `<div class="perf"><div class="ph">🎬 광고 성과</div>
+      ${it.prodNote?`<div class="pn">만든 것: ${esc(it.prodNote)}</div>`:""}
+      <div class="pn">연결한 광고(${esc(it.ads.join(", "))})가 아직 집행 기록에 없어요</div></div>`;
+  const roas=L.spend? (L.rev/L.spend).toFixed(2):"-", cpa=L.purch? won(L.spend/L.purch):"-";
+  const ctr=L.imp? (L.clicks/L.imp*100).toFixed(2)+"%":"-";
+  const live=p.list.filter(a=>a.status==="ACTIVE").length;
+  return `<div class="perf">
+    <div class="ph">🎬 광고 ${p.list.length}개 <span class="${p.v.c}">${p.v.t}</span></div>
+    ${it.prodNote?`<div class="pn">만든 것: ${esc(it.prodNote)}</div>`:""}
+    <div class="pg">
+      <span>광고비 <b>${won(L.spend)}</b></span><span>구매 <b>${L.purch}건</b></span>
+      <span>매출 <b>${won(L.rev)}</b></span><span>광고비 대비 매출 <b>${roas}배</b></span>
+      <span>구매 1건당 <b>${cpa}</b></span><span>클릭률 <b>${ctr}</b></span>
+    </div>
+    <div class="pn">최근 ${adPerf.recentDays||14}일: ${R.spend? `광고비 ${won(R.spend)} · 구매 ${R.purch}건`+(R.purch?` · 1건당 ${won(R.spend/R.purch)}`:"") : "집행 없음"} · 지금 켜진 광고 ${live}개</div>
+    <div class="pn">누적 기준 · 손익분기 1건당 ${won(adPerf.breakevenCpa)} · 갱신 ${(adPerf.generatedAt||"").slice(0,10)}</div>
+  </div>`;
+}
+function perfStatsHtml(a){
+  const prod=a.filter(i=>i.status==="produced");
+  if(!prod.length) return "";
+  const rows=prod.map(i=>({i,p:perfOf(i)})).sort((x,y)=>y.p.score-x.p.score || y.p.life.spend-x.p.life.spend);
+  const tot=sumM(rows.flatMap(r=>r.p.list).filter((x,ix,arr)=>arr.findIndex(y=>y.id===x.id)===ix),"life");
+  return `<h3>🎬 제작완료 광고 성과 (누적)</h3>
+    <div class="small" style="margin-bottom:6px">제작완료 ${prod.length}개 · 광고 연결 ${prod.filter(i=>(i.ads||[]).length).length}개 · 합계 광고비 ${won(tot.spend)} · 구매 ${tot.purch}건 · 매출 ${won(tot.rev)}</div>
+    <div style="overflow-x:auto"><table class="stats">
+      <tr><th>소재</th><th>광고비</th><th>구매</th><th>1건당</th><th>매출/광고비</th><th>판정</th></tr>
+      ${rows.map(({i,p})=>`<tr><td>${esc((i.prodNote||i.title||i.embedId||"").slice(0,26))}</td>
+        <td>${p.life.spend?won(p.life.spend):"-"}</td><td>${p.life.purch||"-"}</td>
+        <td>${p.life.purch?won(p.life.spend/p.life.purch):"-"}</td><td>${p.life.spend?(p.life.rev/p.life.spend).toFixed(2):"-"}</td>
+        <td class="${(i.ads||[]).length?p.v.c:"v-none"}" style="text-align:left">${(i.ads||[]).length?p.v.t:"광고 연결 안 됨"}</td></tr>`).join("")}
+    </table></div>`;
+}
+/* 광고 연결 모달 */
+let adEditId=null, adPick=new Set();
+function openAdLink(id){
+  const it=state.items.find(x=>x.id===id); if(!it) return;
+  adEditId=id;
+  adPick=new Set((it.ads||[]).filter(isAdId));
+  document.getElementById("adNote").value=it.prodNote||"";
+  document.getElementById("adKw").value=(it.ads||[]).filter(s=>!isAdId(s)).join(", ");
+  document.getElementById("adQ").value="";
+  renderAdList();
+  document.getElementById("mAds").classList.add("open");
+  if(!adPerf.ads.length) fetchAdPerf().then(renderAdList);
+}
+function renderAdList(){
+  const el=document.getElementById("adList"); const q=document.getElementById("adQ").value.trim().toLowerCase();
+  document.getElementById("adMeta").textContent = adPerf.ads.length ? `(${adPerf.ads.length}개 · ${(adPerf.generatedAt||"").slice(0,10)} 기준)` : "";
+  if(!adPerf.ads.length){ el.innerHTML=`<div class="small">${adPerfErr||"광고 목록을 불러오는 중…"} — 목록이 없어도 위 '이름에 들어간 말'로 연결할 수 있어요</div>`; return; }
+  const kws=document.getElementById("adKw").value.split(",").map(s=>s.trim().toLowerCase()).filter(Boolean);
+  const list=adPerf.ads.filter(a=>!q || (a.name+" "+a.campaign+" "+a.adset).toLowerCase().includes(q));
+  el.innerHTML=list.map(a=>{
+    const byKw=kws.some(w=>(a.name||"").toLowerCase().includes(w));
+    const L=a.life;
+    return `<label class="adrow"><input type="checkbox" data-adid="${a.id}" ${adPick.has(a.id)||byKw?"checked":""} ${byKw?"disabled title='이름 키워드로 자동 연결됨'":""}>
+      <div><div><b>${esc(a.name)}</b> ${a.status==="ACTIVE"?'<span class="badge b-reg">켜짐</span>':""}</div>
+      <div class="am">${esc(a.campaign)} · ${a.created||""} · 광고비 ${won(L.spend)} · 구매 ${L.purch}건</div></div></label>`;
+  }).join("") || `<div class="small">검색 결과 없음</div>`;
+  el.querySelectorAll("[data-adid]").forEach(c=>c.onchange=()=>{ c.checked?adPick.add(c.dataset.adid):adPick.delete(c.dataset.adid); });
+}
+document.getElementById("adQ").oninput=renderAdList;
+document.getElementById("adKw").oninput=renderAdList;
+document.getElementById("adSave").onclick=()=>{
+  const it=state.items.find(x=>x.id===adEditId); if(!it) return;
+  const kws=document.getElementById("adKw").value.split(",").map(s=>s.trim()).filter(Boolean);
+  const ads=[...new Set([...adPick, ...kws])];
+  const note=document.getElementById("adNote").value.trim();
+  const chg=[];
+  if(JSON.stringify(ads)!==JSON.stringify(it.ads||[])){ it.ads=ads; chg.push("ads"); }
+  if(note!==(it.prodNote||"")){ it.prodNote=note; chg.push("prodNote"); }
+  if(it.status!=="produced"){ it.status="produced"; chg.push("status"); }
+  document.getElementById("mAds").classList.remove("open");
+  if(!chg.length) return;
+  touch(it,...chg);
+  addLog("광고연결",(it.title||it.embedId||"").slice(0,30)+" → "+ads.length+"개");
+  persist(); toast("🎬 광고 "+ads.length+"개 연결됨");
+};
+
 /* ====================== 통계 ====================== */
 document.getElementById("btnStats").onclick=()=>{
   const a=alive();
@@ -948,7 +1122,8 @@ document.getElementById("btnStats").onclick=()=>{
       <tr><th>태그</th>${sk.map(k=>`<th>${STATUS[k].slice(2)}</th>`).join("")}<th>합계</th></tr>
       ${state.tagGroups.types.map(t=>row(t,"types")).join("")}
     </table></div>
-    <div class="small" style="margin-top:10px">태그 없는 항목: ${a.filter(i=>!i.needs.length&&!i.types.length).length}개</div>`;
+    <div class="small" style="margin-top:10px">태그 없는 항목: ${a.filter(i=>!i.needs.length&&!i.types.length).length}개</div>
+    ${perfStatsHtml(a)}`;
   document.getElementById("mStats").classList.add("open");
 };
 document.getElementById("btnHelp").onclick=()=>document.getElementById("mHelp").classList.add("open");
@@ -992,7 +1167,7 @@ async function ghPut(sha){
 }
 function mergeRemote(remote){
   if(!remote||!remote.items) return;
-  const byId={}; remote.items.forEach(i=>{ i.needs=i.needs||[]; i.types=i.types||[]; if(i.rating==null) i.rating=i.star?5:0; byId[i.id]=i; });
+  const byId={}; remote.items.forEach(i=>{ i.needs=i.needs||[]; i.types=i.types||[]; i.ads=i.ads||[]; if(i.rating==null) i.rating=i.star?5:0; byId[i.id]=i; });
   state.items.forEach(i=>{ byId[i.id]=mergeItem(i, byId[i.id]); });
   state.items=Object.values(byId);
   // 태그 병합 (삭제 기록 반영)
@@ -1218,6 +1393,7 @@ function requireLogin(){
   document.getElementById("mLogin").classList.toggle("open", !ok);
   document.getElementById("lHint").textContent = (state.accounts&&state.accounts.length)?"":"계정 정보를 불러오는 중… 몇 초 뒤 로그인해 주세요";
   document.getElementById("btnAdmin").style.display = isMaster()? "":"none";
+  if(ok && !adPerf.generatedAt && !adPerfBusy) fetchAdPerf();
   if(ok && conf.name!==sess.id){ conf.name=sess.id; localStorage.setItem(LS_CONF,JSON.stringify(conf)); }
   // 팀 공유 토큰 자동 적용 (vault 토큰이 항상 이김 — 이전에 잘못 입력한 토큰 덮어씁)
   if(ok && state.vault && state.vault.gh){
@@ -1323,7 +1499,7 @@ async function silentPull(){
   const ae=document.activeElement;
   if(ae && (ae.classList.contains("ctitle-in")||ae.classList.contains("cmemo-in"))) return; // 메모 작성 중엔 화면 갱신 보류
   lastPull=Date.now();
-  fetchViral();
+  fetchViral(); fetchAdPerf();
   try{
     let data=null;
     if(conf.token&&conf.repo){ data=(await ghGet()).data; }
@@ -1347,6 +1523,7 @@ document.addEventListener("visibilitychange",()=>{ if(!document.hidden) silentPu
 if("serviceWorker" in navigator && location.protocol==="https:"){
   navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
+fetchAdPerf();
 render();
 </script>
 </body>
