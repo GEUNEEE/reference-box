@@ -14188,19 +14188,19 @@
     {
       "id": "mxfrw51zhpscp",
       "addedAt": "2026-12-09T06:54:29.015Z",
-      "updatedAt": "2026-12-09T06:54:29.015Z",
+      "updatedAt": "2026-12-09T07:24:33.816Z",
       "addedBy": "느네",
       "url": "https://www.instagram.com/reel/DgLv59HzUlN/",
       "platform": "instagram",
       "embedId": "DgLv59HzUlN",
       "title": "",
-      "memo": "",
+      "memo": "목소리가 안나와서 바로 만들 수 있음. 섞어템들을 연결해봐야할듯",
       "needs": [],
       "types": [],
       "status": "inbox",
       "ft": {
         "title": "2026-12-09T06:54:29.015Z",
-        "memo": "2026-12-09T06:54:29.015Z",
+        "memo": "2026-12-09T07:24:33.816Z",
         "needs": "2026-12-09T06:54:29.015Z",
         "types": "2026-12-09T06:54:29.015Z",
         "status": "2026-12-09T06:54:29.015Z",
@@ -14957,6 +14957,12 @@
       "u": "느네",
       "a": "로그인",
       "d": ""
+    },
+    {
+      "t": "2026-12-09T07:24:33.816Z",
+      "u": "눈길",
+      "a": "메모",
+      "d": "DgLv59HzUlN"
     }
   ],
   "viralHidden": {},
