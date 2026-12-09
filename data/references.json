@@ -13641,9 +13641,9 @@
       "perms": {
         "delete": false
       },
-      "removed": false,
+      "removed": true,
       "createdAt": "2026-09-28T05:20:25.000Z",
-      "updatedAt": "2026-09-28T05:20:25.000Z"
+      "updatedAt": "2026-12-09T06:02:09.000Z"
     }
   ],
   "logs": [
