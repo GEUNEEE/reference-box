@@ -14100,6 +14100,20 @@
         "ads": "2026-12-09T06:46:47.809Z",
         "prodNote": "2026-12-09T06:46:47.809Z"
       }
+    },
+    {
+      "id": "mxfrpe1h8wn0f",
+      "addedAt": "2026-12-09T06:49:14.069Z",
+      "updatedAt": "2026-12-09T06:49:14.069Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/p/DfG4Zo8sDno/",
+      "platform": "instagram",
+      "embedId": "DfG4Zo8sDno",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox"
     }
   ],
   "accounts": [
@@ -14747,6 +14761,12 @@
       "u": "느네",
       "a": "수정",
       "d": ""
+    },
+    {
+      "t": "2026-12-09T06:49:14.069Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
     }
   ],
   "viralHidden": {},
