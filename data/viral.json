@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T22:20:02Z",
+ "generatedAt": "2026-12-09T06:33:18Z",
  "criteria": {
   "abs_views": 100000,
   "ratio_x": 5.0,
@@ -23,7 +23,7 @@
    "comments": 23,
    "shares": 23,
    "postedAt": "2026-12-02T18:47:12.000Z",
-   "ageHours": 124,
+   "ageHours": 156,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -51,7 +51,7 @@
    "comments": 14,
    "shares": 238,
    "postedAt": "2026-11-28T05:21:00.000Z",
-   "ageHours": 233,
+   "ageHours": 265,
    "region": "domestic",
    "flags": [
     "abs",
@@ -80,7 +80,7 @@
    "comments": 5,
    "shares": 64,
    "postedAt": "2026-11-09T08:41:31.000Z",
-   "ageHours": 686,
+   "ageHours": 718,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -108,7 +108,7 @@
    "comments": 385,
    "shares": 5608,
    "postedAt": "2026-10-14T08:14:32.000Z",
-   "ageHours": 1310,
+   "ageHours": 1342,
    "region": "global",
    "flags": [
     "abs",
@@ -137,7 +137,7 @@
    "comments": 12,
    "shares": 68,
    "postedAt": "2026-10-09T04:31:17.000Z",
-   "ageHours": 1434,
+   "ageHours": 1466,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -165,7 +165,7 @@
    "comments": 495,
    "shares": 12100,
    "postedAt": "2026-09-29T12:22:16.000Z",
-   "ageHours": 1666,
+   "ageHours": 1698,
    "region": "global",
    "flags": [
     "abs",
@@ -194,7 +194,7 @@
    "comments": 383,
    "shares": 16200,
    "postedAt": "2026-08-30T09:21:36.000Z",
-   "ageHours": 2389,
+   "ageHours": 2421,
    "region": "domestic",
    "flags": [
     "abs",
@@ -223,7 +223,7 @@
    "comments": 3008,
    "shares": 11600,
    "postedAt": "2026-11-13T14:26:39.000Z",
-   "ageHours": 584,
+   "ageHours": 616,
    "region": "global",
    "flags": [
     "abs",
@@ -252,7 +252,7 @@
    "comments": 591,
    "shares": 1761,
    "postedAt": "2026-10-20T11:12:25.000Z",
-   "ageHours": 1163,
+   "ageHours": 1195,
    "region": "domestic",
    "flags": [
     "abs"
@@ -280,7 +280,7 @@
    "comments": 605,
    "shares": 3951,
    "postedAt": "2026-10-07T11:05:36.000Z",
-   "ageHours": 1475,
+   "ageHours": 1507,
    "region": "domestic",
    "flags": [
     "abs"
@@ -308,7 +308,7 @@
    "comments": 341,
    "shares": 188,
    "postedAt": "2026-10-13T01:25:40.000Z",
-   "ageHours": 1341,
+   "ageHours": 1373,
    "region": "domestic",
    "flags": [
     "abs",
@@ -337,7 +337,7 @@
    "comments": 86,
    "shares": 1674,
    "postedAt": "2026-10-14T07:14:19.000Z",
-   "ageHours": 1311,
+   "ageHours": 1343,
    "region": "domestic",
    "flags": [
     "abs",
@@ -366,7 +366,7 @@
    "comments": 108,
    "shares": 2119,
    "postedAt": "2026-11-25T13:57:33.000Z",
-   "ageHours": 296,
+   "ageHours": 329,
    "region": "domestic",
    "flags": [
     "abs",
@@ -395,7 +395,7 @@
    "comments": 17,
    "shares": 103,
    "postedAt": "2026-09-11T15:02:13.000Z",
-   "ageHours": 2095,
+   "ageHours": 2128,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -423,7 +423,7 @@
    "comments": 95,
    "shares": 472,
    "postedAt": "2026-10-01T11:34:29.000Z",
-   "ageHours": 1619,
+   "ageHours": 1651,
    "region": "domestic",
    "flags": [
     "abs",
@@ -452,7 +452,7 @@
    "comments": 72,
    "shares": 237,
    "postedAt": "2026-11-05T06:31:48.000Z",
-   "ageHours": 784,
+   "ageHours": 816,
    "region": "domestic",
    "flags": [
     "abs",
@@ -481,7 +481,7 @@
    "comments": 257,
    "shares": 488,
    "postedAt": "2026-09-24T03:15:26.000Z",
-   "ageHours": 1795,
+   "ageHours": 1827,
    "region": "domestic",
    "flags": [
     "abs"
@@ -509,7 +509,7 @@
    "comments": 41,
    "shares": 1901,
    "postedAt": "2026-10-05T09:11:57.000Z",
-   "ageHours": 1525,
+   "ageHours": 1557,
    "region": "domestic",
    "flags": [
     "abs"
@@ -537,7 +537,7 @@
    "comments": 167,
    "shares": 814,
    "postedAt": "2026-10-11T11:12:53.000Z",
-   "ageHours": 1379,
+   "ageHours": 1411,
    "region": "domestic",
    "flags": [
     "abs"
@@ -565,7 +565,7 @@
    "comments": 225,
    "shares": 1044,
    "postedAt": "2026-10-23T10:09:35.000Z",
-   "ageHours": 1092,
+   "ageHours": 1124,
    "region": "domestic",
    "flags": [
     "abs"
@@ -593,7 +593,7 @@
    "comments": 56,
    "shares": 108,
    "postedAt": "2026-10-16T08:52:10.000Z",
-   "ageHours": 1261,
+   "ageHours": 1294,
    "region": "domestic",
    "flags": [
     "abs"
@@ -621,7 +621,7 @@
    "comments": 357,
    "shares": 78,
    "postedAt": "2026-10-13T12:47:43.000Z",
-   "ageHours": 1330,
+   "ageHours": 1362,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -649,7 +649,7 @@
    "comments": 176,
    "shares": 9,
    "postedAt": "2026-10-31T05:29:36.000Z",
-   "ageHours": 905,
+   "ageHours": 937,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -677,7 +677,7 @@
    "comments": 585,
    "shares": 4680,
    "postedAt": "2026-11-22T06:22:30.000Z",
-   "ageHours": 376,
+   "ageHours": 408,
    "region": "domestic",
    "flags": [
     "abs"
@@ -705,7 +705,7 @@
    "comments": 480,
    "shares": 4161,
    "postedAt": "2026-11-22T06:31:09.000Z",
-   "ageHours": 376,
+   "ageHours": 408,
    "region": "domestic",
    "flags": [
     "abs"
@@ -733,7 +733,7 @@
    "comments": 16,
    "shares": 66,
    "postedAt": "2026-11-26T13:12:52.000Z",
-   "ageHours": 273,
+   "ageHours": 305,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -761,7 +761,7 @@
    "comments": 35,
    "shares": 171,
    "postedAt": "2026-10-18T10:35:25.000Z",
-   "ageHours": 1212,
+   "ageHours": 1244,
    "region": "domestic",
    "flags": [
     "abs"
@@ -789,7 +789,7 @@
    "comments": 36,
    "shares": 138,
    "postedAt": "2026-11-05T12:02:38.000Z",
-   "ageHours": 778,
+   "ageHours": 811,
    "region": "domestic",
    "flags": [
     "abs",
@@ -818,7 +818,7 @@
    "comments": 27,
    "shares": 227,
    "postedAt": "2026-10-29T14:06:35.000Z",
-   "ageHours": 944,
+   "ageHours": 976,
    "region": "domestic",
    "flags": [
     "abs"
@@ -846,7 +846,7 @@
    "comments": 12,
    "shares": 19,
    "postedAt": "2026-10-04T09:12:27.000Z",
-   "ageHours": 1549,
+   "ageHours": 1581,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -874,7 +874,7 @@
    "comments": 80,
    "shares": 426,
    "postedAt": "2026-10-21T10:13:47.000Z",
-   "ageHours": 1140,
+   "ageHours": 1172,
    "region": "domestic",
    "flags": [
     "abs"
