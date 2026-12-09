@@ -14191,6 +14191,46 @@
       "memo": "",
       "needs": [],
       "types": [],
+      "status": "inbox",
+      "ft": {
+        "title": "2026-12-09T06:54:29.015Z",
+        "memo": "2026-12-09T06:54:29.015Z",
+        "needs": "2026-12-09T06:54:29.015Z",
+        "types": "2026-12-09T06:54:29.015Z",
+        "status": "2026-12-09T06:54:29.015Z",
+        "rating": "2026-12-09T06:54:29.015Z",
+        "deleted": "2026-12-09T06:54:29.015Z",
+        "url": "2026-12-09T06:54:29.015Z",
+        "ads": "2026-12-09T06:54:29.015Z",
+        "prodNote": "2026-12-09T06:54:29.015Z"
+      }
+    },
+    {
+      "id": "mxfrx6l72jq8i",
+      "addedAt": "2026-12-09T06:55:17.659Z",
+      "updatedAt": "2026-12-09T06:55:17.659Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/reel/Dfev69ZMF0C/",
+      "platform": "instagram",
+      "embedId": "Dfev69ZMF0C",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox"
+    },
+    {
+      "id": "mxfs0j4sgd8bs",
+      "addedAt": "2026-12-09T06:57:53.884Z",
+      "updatedAt": "2026-12-09T06:57:53.884Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/reel/DeoFvDJx1Qd/",
+      "platform": "instagram",
+      "embedId": "DeoFvDJx1Qd",
+      "title": "",
+      "memo": "이 제품이랑 오빠거 제품 연결해도될듯",
+      "needs": [],
+      "types": [],
       "status": "inbox"
     }
   ],
@@ -14860,6 +14900,18 @@
     },
     {
       "t": "2026-12-09T06:54:29.015Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:55:17.659Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:57:53.884Z",
       "u": "느네",
       "a": "추가",
       "d": "1개"
