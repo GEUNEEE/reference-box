@@ -14269,6 +14269,20 @@
         "ads": "2026-12-09T06:57:53.884Z",
         "prodNote": "2026-12-09T06:57:53.884Z"
       }
+    },
+    {
+      "id": "mxg6q5az9mv30",
+      "addedAt": "2026-12-09T13:49:43.643Z",
+      "updatedAt": "2026-12-09T13:49:43.643Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/p/DgWmUJrAl25/",
+      "platform": "instagram",
+      "embedId": "DgWmUJrAl25",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox"
     }
   ],
   "accounts": [
@@ -14982,6 +14996,12 @@
       "u": "눈길",
       "a": "메모",
       "d": "Dfev69ZMF0C"
+    },
+    {
+      "t": "2026-12-09T13:49:43.643Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
     }
   ],
   "viralHidden": {},
