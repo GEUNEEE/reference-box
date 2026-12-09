@@ -13829,6 +13829,46 @@
       "memo": "",
       "needs": [],
       "types": [],
+      "status": "inbox",
+      "ft": {
+        "title": "2026-12-09T06:24:46.020Z",
+        "memo": "2026-12-09T06:24:46.020Z",
+        "needs": "2026-12-09T06:24:46.020Z",
+        "types": "2026-12-09T06:24:46.020Z",
+        "status": "2026-12-09T06:24:46.020Z",
+        "rating": "2026-12-09T06:24:46.020Z",
+        "deleted": "2026-12-09T06:24:46.020Z",
+        "url": "2026-12-09T06:24:46.020Z",
+        "ads": "2026-12-09T06:24:46.020Z",
+        "prodNote": "2026-12-09T06:24:46.020Z"
+      }
+    },
+    {
+      "id": "mxfqurrnwcdzx",
+      "addedAt": "2026-12-09T06:25:25.523Z",
+      "updatedAt": "2026-12-09T06:25:25.523Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/reel/Dgq5NXgOlhs/",
+      "platform": "instagram",
+      "embedId": "Dgq5NXgOlhs",
+      "title": "",
+      "memo": "AI 완전 티나는데 댓글수가 마나",
+      "needs": [],
+      "types": [],
+      "status": "inbox"
+    },
+    {
+      "id": "mxfqzd6gruga1",
+      "addedAt": "2026-12-09T06:28:59.896Z",
+      "updatedAt": "2026-12-09T06:28:59.896Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/reel/DgteitvSmhr/",
+      "platform": "instagram",
+      "embedId": "DgteitvSmhr",
+      "title": "",
+      "memo": "이건 내가 사고싶다는 생각이드러써",
+      "needs": [],
+      "types": [],
       "status": "inbox"
     }
   ],
@@ -14414,6 +14454,18 @@
     },
     {
       "t": "2026-12-09T06:24:46.020Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:25:25.523Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:28:59.896Z",
       "u": "느네",
       "a": "추가",
       "d": "1개"
