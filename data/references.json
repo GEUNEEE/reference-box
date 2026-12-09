@@ -13591,6 +13591,39 @@
         "ads": "2026-12-07T06:01:35.000Z",
         "prodNote": "2026-12-07T06:01:35.000Z"
       }
+    },
+    {
+      "id": "mxfqe28n8cc1a",
+      "addedAt": "2026-12-09T06:12:25.944Z",
+      "updatedAt": "2026-12-09T06:12:25.944Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/p/DgXOorog0ar/",
+      "platform": "instagram",
+      "embedId": "DgXOorog0ar",
+      "title": "",
+      "memo": "",
+      "needs": [
+        "다이어트",
+        "미백"
+      ],
+      "types": [],
+      "status": "inbox"
+    },
+    {
+      "id": "mxfqfrdl777wt",
+      "addedAt": "2026-12-09T06:13:45.177Z",
+      "updatedAt": "2026-12-09T06:13:45.177Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/p/DUKHhSmgOAt/",
+      "platform": "instagram",
+      "embedId": "DUKHhSmgOAt",
+      "title": "",
+      "memo": "",
+      "needs": [
+        "미백"
+      ],
+      "types": [],
+      "status": "inbox"
     }
   ],
   "accounts": [
@@ -14124,6 +14157,18 @@
       "u": "느네",
       "a": "메모",
       "d": "DgB5dfXoCOL"
+    },
+    {
+      "t": "2026-12-09T06:12:25.944Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:13:45.177Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
     }
   ],
   "viralHidden": {},
