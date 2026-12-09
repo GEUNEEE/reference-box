@@ -14160,19 +14160,19 @@
     {
       "id": "mxfrsqb2dbo0r",
       "addedAt": "2026-12-09T06:51:49.934Z",
-      "updatedAt": "2026-12-09T06:51:49.934Z",
+      "updatedAt": "2026-12-09T07:25:58.030Z",
       "addedBy": "느네",
       "url": "https://www.instagram.com/reel/DdaJ4ckzL1r/",
       "platform": "instagram",
       "embedId": "DdaJ4ckzL1r",
       "title": "",
-      "memo": "",
+      "memo": "남자 인물과 대본 바꾸면 좋을듯\n남자가 유명한 이유 : 피부과 원래 안좋아서 점점 관리하는걸 시작함",
       "needs": [],
       "types": [],
       "status": "inbox",
       "ft": {
         "title": "2026-12-09T06:51:49.934Z",
-        "memo": "2026-12-09T06:51:49.934Z",
+        "memo": "2026-12-09T07:25:58.030Z",
         "needs": "2026-12-09T06:51:49.934Z",
         "types": "2026-12-09T06:51:49.934Z",
         "status": "2026-12-09T06:51:49.934Z",
@@ -14188,7 +14188,7 @@
     {
       "id": "mxfrw51zhpscp",
       "addedAt": "2026-12-09T06:54:29.015Z",
-      "updatedAt": "2026-12-09T07:24:33.816Z",
+      "updatedAt": "2026-12-09T07:24:37.962Z",
       "addedBy": "느네",
       "url": "https://www.instagram.com/reel/DgLv59HzUlN/",
       "platform": "instagram",
@@ -14204,14 +14204,15 @@
         "needs": "2026-12-09T06:54:29.015Z",
         "types": "2026-12-09T06:54:29.015Z",
         "status": "2026-12-09T06:54:29.015Z",
-        "rating": "2026-12-09T06:54:29.015Z",
+        "rating": "2026-12-09T07:24:37.962Z",
         "deleted": "2026-12-09T06:54:29.015Z",
         "url": "2026-12-09T06:54:29.015Z",
         "ads": "2026-12-09T06:54:29.015Z",
         "prodNote": "2026-12-09T06:54:29.015Z"
       },
       "ads": [],
-      "rating": 0
+      "rating": 4,
+      "star": true
     },
     {
       "id": "mxfrx6l72jq8i",
@@ -14963,6 +14964,12 @@
       "u": "눈길",
       "a": "메모",
       "d": "DgLv59HzUlN"
+    },
+    {
+      "t": "2026-12-09T07:25:58.030Z",
+      "u": "눈길",
+      "a": "메모",
+      "d": "DdaJ4ckzL1r"
     }
   ],
   "viralHidden": {},
