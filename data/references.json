@@ -14217,13 +14217,13 @@
     {
       "id": "mxfrx6l72jq8i",
       "addedAt": "2026-12-09T06:55:17.659Z",
-      "updatedAt": "2026-12-09T06:55:17.659Z",
+      "updatedAt": "2026-12-09T13:02:00.984Z",
       "addedBy": "느네",
       "url": "https://www.instagram.com/reel/Dfev69ZMF0C/",
       "platform": "instagram",
       "embedId": "Dfev69ZMF0C",
       "title": "",
-      "memo": "",
+      "memo": "소리없는 영상이네",
       "needs": [],
       "types": [],
       "status": "inbox",
@@ -14231,7 +14231,7 @@
       "rating": 0,
       "ft": {
         "title": "2026-12-09T06:55:17.659Z",
-        "memo": "2026-12-09T06:55:17.659Z",
+        "memo": "2026-12-09T13:02:00.984Z",
         "needs": "2026-12-09T06:55:17.659Z",
         "types": "2026-12-09T06:55:17.659Z",
         "status": "2026-12-09T06:55:17.659Z",
@@ -14970,6 +14970,12 @@
       "u": "눈길",
       "a": "메모",
       "d": "DdaJ4ckzL1r"
+    },
+    {
+      "t": "2026-12-09T13:02:00.984Z",
+      "u": "눈길",
+      "a": "메모",
+      "d": "Dfev69ZMF0C"
     }
   ],
   "viralHidden": {},
