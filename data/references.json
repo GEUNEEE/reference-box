@@ -5835,7 +5835,10 @@
         "deleted": "2026-09-02T05:57:37.679Z",
         "url": "2026-09-02T05:57:37.679Z"
       },
-      "ads": []
+      "ads": [
+        "신경섬유종"
+      ],
+      "prodNote": "테스트 소재"
     },
     {
       "id": "1a057fa8d97bp2aj",
@@ -14095,12 +14098,12 @@
       "d": ""
     }
   ],
+  "viralHidden": {},
   "deletedTags": {},
   "vault": {
     "gh": "VDBCVmZUSGpZMlYyVjRVU2w0dE11MnhtTFh3NW90djRQMGZmYVpZSXp2WUkxdWtTVEQ3cEtDbjI3eXlfQnVWUFNXekZ0dkNiMElZUERNNUExMV90YXBfYnVodGln",
     "repo": "GEUNEEE/reference-box",
     "branch": "main",
     "adk": "=Uj7Q5R5X2YVLFLq7p3wRseVKyz0cKIXI53t3wazlnwO"
-  },
-  "viralHidden": {}
+  }
 }
