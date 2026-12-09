@@ -14113,6 +14113,46 @@
       "memo": "",
       "needs": [],
       "types": [],
+      "status": "inbox",
+      "ft": {
+        "title": "2026-12-09T06:49:14.069Z",
+        "memo": "2026-12-09T06:49:14.069Z",
+        "needs": "2026-12-09T06:49:14.069Z",
+        "types": "2026-12-09T06:49:14.069Z",
+        "status": "2026-12-09T06:49:14.069Z",
+        "rating": "2026-12-09T06:49:14.069Z",
+        "deleted": "2026-12-09T06:49:14.069Z",
+        "url": "2026-12-09T06:49:14.069Z",
+        "ads": "2026-12-09T06:49:14.069Z",
+        "prodNote": "2026-12-09T06:49:14.069Z"
+      }
+    },
+    {
+      "id": "mxfrqey4bp6ay",
+      "addedAt": "2026-12-09T06:50:01.900Z",
+      "updatedAt": "2026-12-09T06:50:01.900Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/reel/DgCgtnOxw7U/",
+      "platform": "instagram",
+      "embedId": "DgCgtnOxw7U",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox"
+    },
+    {
+      "id": "mxfrsqb2dbo0r",
+      "addedAt": "2026-12-09T06:51:49.934Z",
+      "updatedAt": "2026-12-09T06:51:49.934Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/reel/DdaJ4ckzL1r/",
+      "platform": "instagram",
+      "embedId": "DdaJ4ckzL1r",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
       "status": "inbox"
     }
   ],
@@ -14764,6 +14804,18 @@
     },
     {
       "t": "2026-12-09T06:49:14.069Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:50:01.900Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:51:49.934Z",
       "u": "느네",
       "a": "추가",
       "d": "1개"
