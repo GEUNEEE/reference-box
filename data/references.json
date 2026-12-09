@@ -13932,6 +13932,34 @@
         "ads": "2026-12-09T06:31:14.512Z",
         "prodNote": "2026-12-09T06:31:14.512Z"
       }
+    },
+    {
+      "id": "mxfr6693b8xra",
+      "addedAt": "2026-12-09T06:34:17.511Z",
+      "updatedAt": "2026-12-09T06:34:17.511Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/reel/DeMS7pbBejh/",
+      "platform": "instagram",
+      "embedId": "DeMS7pbBejh",
+      "title": "",
+      "memo": "얘도 계정만든애",
+      "needs": [],
+      "types": [],
+      "status": "inbox"
+    },
+    {
+      "id": "mxfrcd4kmqn8x",
+      "addedAt": "2026-12-09T06:39:06.356Z",
+      "updatedAt": "2026-12-09T06:39:06.356Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/reel/DdyWV90Tkvp/",
+      "platform": "instagram",
+      "embedId": "DdyWV90Tkvp",
+      "title": "",
+      "memo": "화장품 섞어발라템",
+      "needs": [],
+      "types": [],
+      "status": "inbox"
     }
   ],
   "accounts": [
@@ -14534,6 +14562,18 @@
     },
     {
       "t": "2026-12-09T06:31:14.512Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:34:17.511Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
+    },
+    {
+      "t": "2026-12-09T06:39:06.356Z",
       "u": "느네",
       "a": "추가",
       "d": "1개"
