@@ -5835,7 +5835,10 @@
         "deleted": "2026-09-02T05:57:37.679Z",
         "url": "2026-09-02T05:57:37.679Z"
       },
-      "ads": []
+      "ads": [
+        "신경섬유종"
+      ],
+      "prodNote": "테스트 소재"
     },
     {
       "id": "1a057fa8d97bp2aj",
@@ -11095,7 +11098,9 @@
       "title": "",
       "memo": "",
       "needs": [],
-      "types": [],
+      "types": [
+        "웰니스 Ref."
+      ],
       "status": "inbox",
       "rating": 0,
       "addedBy": "눈길",
@@ -11177,7 +11182,9 @@
       "title": "",
       "memo": "",
       "needs": [],
-      "types": [],
+      "types": [
+        "웰니스 Ref."
+      ],
       "status": "inbox",
       "rating": 0,
       "addedBy": "눈길",
@@ -11343,7 +11350,9 @@
       "title": "",
       "memo": "",
       "needs": [],
-      "types": [],
+      "types": [
+        "웰니스 Ref."
+      ],
       "status": "inbox",
       "rating": 0,
       "addedBy": "눈길",
@@ -14288,6 +14297,22 @@
         "ads": "2026-12-09T13:49:43.643Z",
         "prodNote": "2026-12-09T13:49:43.643Z"
       }
+    },
+    {
+      "id": "mxg6vpmqsk778",
+      "addedAt": "2026-12-09T13:54:03.266Z",
+      "updatedAt": "2026-12-09T13:54:03.266Z",
+      "addedBy": "느네",
+      "url": "https://www.instagram.com/p/DfT3lDjAweU/",
+      "platform": "instagram",
+      "embedId": "DfT3lDjAweU",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox",
+      "ads": [],
+      "rating": 0
     }
   ],
   "accounts": [
@@ -15007,14 +15032,20 @@
       "u": "느네",
       "a": "추가",
       "d": "1개"
+    },
+    {
+      "t": "2026-12-09T13:54:03.266Z",
+      "u": "느네",
+      "a": "추가",
+      "d": "1개"
     }
   ],
+  "viralHidden": {},
   "deletedTags": {},
   "vault": {
     "gh": "VDBCVmZUSGpZMlYyVjRVU2w0dE11MnhtTFh3NW90djRQMGZmYVpZSXp2WUkxdWtTVEQ3cEtDbjI3eXlfQnVWUFNXekZ0dkNiMElZUERNNUExMV90YXBfYnVodGln",
     "repo": "GEUNEEE/reference-box",
     "branch": "main",
     "adk": "=Uj7Q5R5X2YVLFLq7p3wRseVKyz0cKIXI53t3wazlnwO"
-  },
-  "viralHidden": {}
+  }
 }
