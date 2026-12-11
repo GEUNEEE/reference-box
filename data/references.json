@@ -14313,6 +14313,21 @@
       "status": "inbox",
       "ads": [],
       "rating": 0
+    },
+    {
+      "id": "1a263eb7f2arhz48",
+      "url": "https://www.instagram.com/reel/DfXKKB9vgXn/",
+      "platform": "instagram",
+      "embedId": "DfXKKB9vgXn",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox",
+      "rating": 0,
+      "addedBy": "눈길",
+      "addedAt": "2026-12-11T07:05:07.000Z",
+      "updatedAt": "2026-12-11T07:05:07.000Z"
     }
   ],
   "accounts": [
