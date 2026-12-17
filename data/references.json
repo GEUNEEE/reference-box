@@ -14355,7 +14355,8 @@
       "rating": 0,
       "addedBy": "눈길",
       "addedAt": "2026-12-16T23:49:48.000Z",
-      "updatedAt": "2026-12-16T23:49:48.000Z"
+      "updatedAt": "2026-12-16T23:49:48.000Z",
+      "ads": []
     },
     {
       "id": "1a282c349ffxzeby",
@@ -14370,9 +14371,11 @@
       "rating": 0,
       "addedBy": "눈길",
       "addedAt": "2026-12-17T06:49:26.000Z",
-      "updatedAt": "2026-12-17T06:49:26.000Z"
+      "updatedAt": "2026-12-17T06:49:26.000Z",
+      "ads": []
     }
   ],
+  "deletedTags": {},
   "accounts": [
     {
       "id": "눈길",
@@ -15098,12 +15101,11 @@
       "d": "1개"
     }
   ],
-  "viralHidden": {},
-  "deletedTags": {},
   "vault": {
     "gh": "VDBCVmZUSGpZMlYyVjRVU2w0dE11MnhtTFh3NW90djRQMGZmYVpZSXp2WUkxdWtTVEQ3cEtDbjI3eXlfQnVWUFNXekZ0dkNiMElZUERNNUExMV90YXBfYnVodGln",
     "repo": "GEUNEEE/reference-box",
     "branch": "main",
     "adk": "=Uj7Q5R5X2YVLFLq7p3wRseVKyz0cKIXI53t3wazlnwO"
-  }
+  },
+  "viralHidden": {}
 }
