@@ -14373,6 +14373,21 @@
       "addedAt": "2026-12-17T06:49:26.000Z",
       "updatedAt": "2026-12-17T06:49:26.000Z",
       "ads": []
+    },
+    {
+      "id": "1a28d7b2db9ty18t",
+      "url": "https://www.instagram.com/reel/DgsD-2oTJEt/",
+      "platform": "instagram",
+      "embedId": "DgsD-2oTJEt",
+      "title": "",
+      "memo": "",
+      "needs": [],
+      "types": [],
+      "status": "inbox",
+      "rating": 0,
+      "addedBy": "눈길",
+      "addedAt": "2026-12-19T08:46:29.000Z",
+      "updatedAt": "2026-12-19T08:46:29.000Z"
     }
   ],
   "deletedTags": {},
