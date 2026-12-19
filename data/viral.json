@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-18T22:20:01Z",
+ "generatedAt": "2026-12-19T22:20:01Z",
  "criteria": {
   "abs_views": 100000,
   "ratio_x": 5.0,
@@ -23,7 +23,7 @@
    "comments": 23,
    "shares": 23,
    "postedAt": "2026-12-02T18:47:12.000Z",
-   "ageHours": 388,
+   "ageHours": 412,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -51,7 +51,7 @@
    "comments": 14,
    "shares": 238,
    "postedAt": "2026-11-28T05:21:00.000Z",
-   "ageHours": 497,
+   "ageHours": 521,
    "region": "domestic",
    "flags": [
     "abs",
@@ -80,7 +80,7 @@
    "comments": 5,
    "shares": 64,
    "postedAt": "2026-11-09T08:41:31.000Z",
-   "ageHours": 950,
+   "ageHours": 974,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -96,35 +96,6 @@
    "firstSeen": "2026-11-23"
   },
   {
-   "key": "tiktok:7696433898858827028",
-   "platform": "tiktok",
-   "embedId": "7696433898858827028",
-   "url": "https://www.tiktok.com/@beautielism/video/7696433898858827028",
-   "title": "#makeuptutorial #douyin #grwm #photogenic Dr. MYSTERY Purple Tea Bifida Ferment ",
-   "author": "beautielism",
-   "followers": 3893,
-   "views": 891200,
-   "likes": 129200,
-   "comments": 385,
-   "shares": 5608,
-   "postedAt": "2026-10-14T08:14:32.000Z",
-   "ageHours": 1574,
-   "region": "global",
-   "flags": [
-    "abs",
-    "ratio"
-   ],
-   "ratio": 228.9,
-   "medianX": null,
-   "tier": "🔥🔥",
-   "score": 55.4,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIwerzEQbljSHgpgGCWVAcMMAQoCcDAe8nnI0f~tplv-tiktokx-origin.image?dr=9636&x-expires=1792641600&x-signature=BwQlDHxdmlgHZ9LUmrFJvKlUERM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "firstSeen": "2026-10-20"
-  },
-  {
    "key": "tiktok:7694520757828799745",
    "platform": "tiktok",
    "embedId": "7694520757828799745",
@@ -137,7 +108,7 @@
    "comments": 12,
    "shares": 68,
    "postedAt": "2026-10-09T04:31:17.000Z",
-   "ageHours": 1698,
+   "ageHours": 1722,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -153,64 +124,6 @@
    "firstSeen": "2026-11-02"
   },
   {
-   "key": "tiktok:7690931436018224385",
-   "platform": "tiktok",
-   "embedId": "7690931436018224385",
-   "url": "https://www.tiktok.com/@me_.3ll/video/7690931436018224385",
-   "title": "#makeuptutorial ⁡ ❥Base ABOUT TONE — Skin Layer Fit Foundation 19 d’Alba — First",
-   "author": "me_.3ll",
-   "followers": 292800,
-   "views": 2800000,
-   "likes": 369000,
-   "comments": 495,
-   "shares": 12100,
-   "postedAt": "2026-09-29T12:22:16.000Z",
-   "ageHours": 1930,
-   "region": "global",
-   "flags": [
-    "abs",
-    "ratio"
-   ],
-   "ratio": 9.6,
-   "medianX": null,
-   "tier": "🔥🔥",
-   "score": 48.2,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYXEnf67CgZRDQAIAU3EA2CUrBuFECQwqv1eAC~tplv-tiktokx-origin.image?dr=9636&x-expires=1795039200&x-signature=PM0FZ40qcA34Ap97rnh05tO1Fys%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "firstSeen": "2026-10-20"
-  },
-  {
-   "key": "tiktok:7679752376344956181",
-   "platform": "tiktok",
-   "embedId": "7679752376344956181",
-   "url": "https://www.tiktok.com/@easy_yun__/video/7679752376344956181",
-   "title": "고양이를 곁들인 메이크업 튜토리얼 가져왔서욥 🐈‍⬛🖤 . . 화장품 정보🤍 Eyeshadow (아이섀도우) CLIO PRO EYE PALETTE",
-   "author": "easy_yun__",
-   "followers": 114800,
-   "views": 2800000,
-   "likes": 353300,
-   "comments": 383,
-   "shares": 16200,
-   "postedAt": "2026-08-30T09:21:36.000Z",
-   "ageHours": 2653,
-   "region": "domestic",
-   "flags": [
-    "abs",
-    "ratio"
-   ],
-   "ratio": 24.4,
-   "medianX": null,
-   "tier": "🔥🔥",
-   "score": 48.2,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owrIAXTIXeo9GLqTiLeJRoI4TGeieWAAGBFvSQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1792641600&x-signature=RQ38YHc1Ys8jd6mDetjdkn7Ifhg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "firstSeen": "2026-10-20"
-  },
-  {
    "key": "tiktok:7707662256531672351",
    "platform": "tiktok",
    "embedId": "7707662256531672351",
@@ -223,7 +136,7 @@
    "comments": 3008,
    "shares": 11600,
    "postedAt": "2026-11-13T14:26:39.000Z",
-   "ageHours": 848,
+   "ageHours": 872,
    "region": "global",
    "flags": [
     "abs",
@@ -252,7 +165,7 @@
    "comments": 210,
    "shares": 489,
    "postedAt": "2026-09-30T09:00:00.000Z",
-   "ageHours": 1909,
+   "ageHours": 1933,
    "region": "global",
    "flags": [
     "abs",
@@ -269,6 +182,34 @@
    "firstSeen": "2026-10-29"
   },
   {
+   "key": "tiktok:7711341980558593286",
+   "platform": "tiktok",
+   "embedId": "7711341980558593286",
+   "url": "https://www.tiktok.com/@liu.bui510/video/7711341980558593286",
+   "title": "Wasian makeup #makeup #goclamdep #makeuptips #xinhdepmoingay #lamdep",
+   "author": "liu.bui510",
+   "followers": 527000,
+   "views": 1700000,
+   "likes": 243000,
+   "comments": 294,
+   "shares": 17900,
+   "postedAt": "2026-11-23T12:25:22.000Z",
+   "ageHours": 634,
+   "region": "global",
+   "flags": [
+    "abs"
+   ],
+   "ratio": 3.2,
+   "medianX": null,
+   "tier": "🔥",
+   "score": 41.0,
+   "source": "tiktok:메이크업",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oMUwCsAMEEt9B3ABDMrEEDLCBIvnUAAfgAfFAR~tplv-tiktokx-origin.image?dr=10395&x-expires=1797372000&x-signature=EFWvD8%2FQLO4cGvVB5LyW3RZ1%2Faw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+   "firstSeen": "2026-12-14"
+  },
+  {
    "key": "tiktok:7698706276850748679",
    "platform": "tiktok",
    "embedId": "7698706276850748679",
@@ -281,7 +222,7 @@
    "comments": 591,
    "shares": 1761,
    "postedAt": "2026-10-20T11:12:25.000Z",
-   "ageHours": 1427,
+   "ageHours": 1451,
    "region": "domestic",
    "flags": [
     "abs"
@@ -309,7 +250,7 @@
    "comments": 605,
    "shares": 3951,
    "postedAt": "2026-10-07T11:05:36.000Z",
-   "ageHours": 1739,
+   "ageHours": 1763,
    "region": "domestic",
    "flags": [
     "abs"
@@ -337,7 +278,7 @@
    "comments": 410,
    "shares": 66,
    "postedAt": "2026-12-13T05:37:16.000Z",
-   "ageHours": 137,
+   "ageHours": 161,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -365,7 +306,7 @@
    "comments": 341,
    "shares": 188,
    "postedAt": "2026-10-13T01:25:40.000Z",
-   "ageHours": 1605,
+   "ageHours": 1629,
    "region": "domestic",
    "flags": [
     "abs",
@@ -394,7 +335,7 @@
    "comments": 86,
    "shares": 1674,
    "postedAt": "2026-10-14T07:14:19.000Z",
-   "ageHours": 1575,
+   "ageHours": 1599,
    "region": "domestic",
    "flags": [
     "abs",
@@ -423,7 +364,7 @@
    "comments": 108,
    "shares": 2119,
    "postedAt": "2026-11-25T13:57:33.000Z",
-   "ageHours": 560,
+   "ageHours": 584,
    "region": "domestic",
    "flags": [
     "abs",
@@ -452,7 +393,7 @@
    "comments": 17,
    "shares": 103,
    "postedAt": "2026-09-11T15:02:13.000Z",
-   "ageHours": 2359,
+   "ageHours": 2383,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -480,7 +421,7 @@
    "comments": 23,
    "shares": 39,
    "postedAt": "2026-12-06T08:02:39.000Z",
-   "ageHours": 302,
+   "ageHours": 326,
    "region": "domestic",
    "flags": [
     "abs",
@@ -509,7 +450,7 @@
    "comments": 95,
    "shares": 472,
    "postedAt": "2026-10-01T11:34:29.000Z",
-   "ageHours": 1883,
+   "ageHours": 1907,
    "region": "domestic",
    "flags": [
     "abs",
@@ -538,7 +479,7 @@
    "comments": 7,
    "shares": 9,
    "postedAt": "2026-12-04T09:34:47.000Z",
-   "ageHours": 349,
+   "ageHours": 373,
    "region": "domestic",
    "flags": [
     "abs",
@@ -567,7 +508,7 @@
    "comments": 72,
    "shares": 237,
    "postedAt": "2026-11-05T06:31:48.000Z",
-   "ageHours": 1048,
+   "ageHours": 1072,
    "region": "domestic",
    "flags": [
     "abs",
@@ -584,90 +525,6 @@
    "firstSeen": "2026-11-06"
   },
   {
-   "key": "tiktok:7688935147059612929",
-   "platform": "tiktok",
-   "embedId": "7688935147059612929",
-   "url": "https://www.tiktok.com/@gomanan054/video/7688935147059612929",
-   "title": "가을이 왔다 즐깁시다 . 그런김에 튜토리얼도 ? 🍂🤎✌️ #가을메이크업 #학생메이크업 #연한메이크업 #웜톤메이크업#굽굽메이크업",
-   "author": "gomanan054",
-   "followers": 533700,
-   "views": 429800,
-   "likes": 25000,
-   "comments": 257,
-   "shares": 488,
-   "postedAt": "2026-09-24T03:15:26.000Z",
-   "ageHours": 2059,
-   "region": "domestic",
-   "flags": [
-    "abs"
-   ],
-   "ratio": 0.8,
-   "medianX": null,
-   "tier": "🔥",
-   "score": 21.1,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osCA7SO5IEEQ3Pv91YaiB0BncziJAArvzAlAV~tplv-tiktokx-origin.image?dr=9636&x-expires=1792641600&x-signature=Tp4MnKFA7eQIZCnK1KsltnwSlPA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "firstSeen": "2026-10-20"
-  },
-  {
-   "key": "tiktok:7693108955899333909",
-   "platform": "tiktok",
-   "embedId": "7693108955899333909",
-   "url": "https://www.tiktok.com/@all_zero._.k/video/7693108955899333909",
-   "title": "#makeuptutorial #fyp",
-   "author": "all_zero._.k",
-   "followers": 87300,
-   "views": 384800,
-   "likes": 51400,
-   "comments": 41,
-   "shares": 1901,
-   "postedAt": "2026-10-05T09:11:57.000Z",
-   "ageHours": 1789,
-   "region": "domestic",
-   "flags": [
-    "abs"
-   ],
-   "ratio": 4.4,
-   "medianX": null,
-   "tier": "🔥",
-   "score": 19.5,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osgIGLVTtCDLDLGTgergP4aAIP0G4hztReMAje~tplv-tiktokx-origin.image?dr=9636&x-expires=1792641600&x-signature=aKN3w1Q9CJAQJYlc1CEC3ErRaME%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "firstSeen": "2026-10-20"
-  },
-  {
-   "key": "tiktok:7695366640967355668",
-   "platform": "tiktok",
-   "embedId": "7695366640967355668",
-   "url": "https://www.tiktok.com/@gomanan054/video/7695366640967355668",
-   "title": "Douyin Makeup tutorial 🩷 도우인 메이크업 튜토리얼 #fyp#tiktok #makeuptutorial",
-   "author": "gomanan054",
-   "followers": 533700,
-   "views": 372700,
-   "likes": 31500,
-   "comments": 167,
-   "shares": 814,
-   "postedAt": "2026-10-11T11:12:53.000Z",
-   "ageHours": 1643,
-   "region": "domestic",
-   "flags": [
-    "abs"
-   ],
-   "ratio": 0.7,
-   "medianX": null,
-   "tier": "🔥",
-   "score": 19.0,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIOKbaiELNp0EDAnTAvYB9nAAAstIzxQiBNbP~tplv-tiktokx-origin.image?dr=9636&x-expires=1792641600&x-signature=F9Tb2tLYpW1cEdcFCb95skbOk5A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "firstSeen": "2026-10-20"
-  },
-  {
    "key": "tiktok:7699803341857049864",
    "platform": "tiktok",
    "embedId": "7699803341857049864",
@@ -680,7 +537,7 @@
    "comments": 225,
    "shares": 1044,
    "postedAt": "2026-10-23T10:09:35.000Z",
-   "ageHours": 1356,
+   "ageHours": 1380,
    "region": "domestic",
    "flags": [
     "abs"
@@ -708,7 +565,7 @@
    "comments": 56,
    "shares": 108,
    "postedAt": "2026-10-16T08:52:10.000Z",
-   "ageHours": 1525,
+   "ageHours": 1549,
    "region": "domestic",
    "flags": [
     "abs"
@@ -736,7 +593,7 @@
    "comments": 357,
    "shares": 78,
    "postedAt": "2026-10-13T12:47:43.000Z",
-   "ageHours": 1594,
+   "ageHours": 1618,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -764,7 +621,7 @@
    "comments": 176,
    "shares": 9,
    "postedAt": "2026-10-31T05:29:36.000Z",
-   "ageHours": 1169,
+   "ageHours": 1193,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -792,7 +649,7 @@
    "comments": 585,
    "shares": 4680,
    "postedAt": "2026-11-22T06:22:30.000Z",
-   "ageHours": 640,
+   "ageHours": 664,
    "region": "domestic",
    "flags": [
     "abs"
@@ -820,7 +677,7 @@
    "comments": 480,
    "shares": 4161,
    "postedAt": "2026-11-22T06:31:09.000Z",
-   "ageHours": 640,
+   "ageHours": 664,
    "region": "domestic",
    "flags": [
     "abs"
@@ -848,7 +705,7 @@
    "comments": 16,
    "shares": 66,
    "postedAt": "2026-11-26T13:12:52.000Z",
-   "ageHours": 537,
+   "ageHours": 561,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -864,34 +721,6 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "key": "tiktok:7697954565362109704",
-   "platform": "tiktok",
-   "embedId": "7697954565362109704",
-   "url": "https://www.tiktok.com/@xugarspice0/video/7697954565362109704",
-   "title": "[저장/공유💕]오늘 원래 다른 거 올릴예정이었는데 이 메이크업 튜토리얼 올려달라는 디엠이나 댓글이 엄청 많이 달려서 이거먼저 오늘 후딱 편집해서",
-   "author": "xugarspice0",
-   "followers": 32700,
-   "views": 121400,
-   "likes": 8337,
-   "comments": 35,
-   "shares": 171,
-   "postedAt": "2026-10-18T10:35:25.000Z",
-   "ageHours": 1476,
-   "region": "domestic",
-   "flags": [
-    "abs"
-   ],
-   "ratio": 3.7,
-   "medianX": null,
-   "tier": "🔥",
-   "score": 2.8,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEAbAfLeDBDqFA5EsUEoKUEO1CcIYgZgxwRCDA~tplv-tiktokx-origin.image?dr=9636&x-expires=1795039200&x-signature=96NoClj9UUzzzTOu1gaWWcR75aI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "firstSeen": "2026-10-20"
-  },
-  {
    "key": "tiktok:7704656593555606792",
    "platform": "tiktok",
    "embedId": "7704656593555606792",
@@ -904,7 +733,7 @@
    "comments": 36,
    "shares": 138,
    "postedAt": "2026-11-05T12:02:38.000Z",
-   "ageHours": 1042,
+   "ageHours": 1066,
    "region": "domestic",
    "flags": [
     "abs",
@@ -933,7 +762,7 @@
    "comments": 27,
    "shares": 227,
    "postedAt": "2026-10-29T14:06:35.000Z",
-   "ageHours": 1208,
+   "ageHours": 1232,
    "region": "domestic",
    "flags": [
     "abs"
@@ -961,7 +790,7 @@
    "comments": 12,
    "shares": 19,
    "postedAt": "2026-10-04T09:12:27.000Z",
-   "ageHours": 1813,
+   "ageHours": 1837,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -989,7 +818,7 @@
    "comments": 80,
    "shares": 426,
    "postedAt": "2026-10-21T10:13:47.000Z",
-   "ageHours": 1404,
+   "ageHours": 1428,
    "region": "domestic",
    "flags": [
     "abs"
@@ -1017,7 +846,7 @@
    "comments": 130,
    "shares": 213,
    "postedAt": "2026-11-16T10:24:01.000Z",
-   "ageHours": 780,
+   "ageHours": 804,
    "region": "domestic",
    "flags": [
     "abs"
