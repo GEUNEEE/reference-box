@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T22:20:01Z",
+ "generatedAt": "2026-12-21T22:20:01Z",
  "criteria": {
   "abs_views": 100000,
   "ratio_x": 5.0,
@@ -23,7 +23,7 @@
    "comments": 23,
    "shares": 23,
    "postedAt": "2026-12-02T18:47:12.000Z",
-   "ageHours": 436,
+   "ageHours": 460,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -51,7 +51,7 @@
    "comments": 14,
    "shares": 238,
    "postedAt": "2026-11-28T05:21:00.000Z",
-   "ageHours": 545,
+   "ageHours": 569,
    "region": "domestic",
    "flags": [
     "abs",
@@ -80,7 +80,7 @@
    "comments": 5,
    "shares": 64,
    "postedAt": "2026-11-09T08:41:31.000Z",
-   "ageHours": 998,
+   "ageHours": 1022,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -108,7 +108,7 @@
    "comments": 12,
    "shares": 68,
    "postedAt": "2026-10-09T04:31:17.000Z",
-   "ageHours": 1746,
+   "ageHours": 1770,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -136,7 +136,7 @@
    "comments": 3008,
    "shares": 11600,
    "postedAt": "2026-11-13T14:26:39.000Z",
-   "ageHours": 896,
+   "ageHours": 920,
    "region": "global",
    "flags": [
     "abs",
@@ -165,7 +165,7 @@
    "comments": 210,
    "shares": 489,
    "postedAt": "2026-09-30T09:00:00.000Z",
-   "ageHours": 1957,
+   "ageHours": 1981,
    "region": "global",
    "flags": [
     "abs",
@@ -194,7 +194,7 @@
    "comments": 294,
    "shares": 17900,
    "postedAt": "2026-11-23T12:25:22.000Z",
-   "ageHours": 658,
+   "ageHours": 682,
    "region": "global",
    "flags": [
     "abs"
@@ -210,34 +210,6 @@
    "firstSeen": "2026-12-14"
   },
   {
-   "key": "tiktok:7698706276850748679",
-   "platform": "tiktok",
-   "embedId": "7698706276850748679",
-   "url": "https://www.tiktok.com/@bbangthug/video/7698706276850748679",
-   "title": "여리여리 메이크업 튜토리얼.mov",
-   "author": "bbangthug",
-   "followers": 1600000,
-   "views": 1500000,
-   "likes": 131200,
-   "comments": 591,
-   "shares": 1761,
-   "postedAt": "2026-10-20T11:12:25.000Z",
-   "ageHours": 1475,
-   "region": "domestic",
-   "flags": [
-    "abs"
-   ],
-   "ratio": 0.9,
-   "medianX": null,
-   "tier": "🔥",
-   "score": 39.2,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQXfkFBRUDqD1pEwTgWcAWKsIf9p84BEulI70B~tplv-tiktokx-origin.image?dr=9636&x-expires=1795039200&x-signature=OQ7yIoKzCzqWSa4c1a%2BxjqIZKx0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "firstSeen": "2026-10-22"
-  },
-  {
    "key": "tiktok:7693880422274551048",
    "platform": "tiktok",
    "embedId": "7693880422274551048",
@@ -250,7 +222,7 @@
    "comments": 605,
    "shares": 3951,
    "postedAt": "2026-10-07T11:05:36.000Z",
-   "ageHours": 1787,
+   "ageHours": 1811,
    "region": "domestic",
    "flags": [
     "abs"
@@ -278,7 +250,7 @@
    "comments": 410,
    "shares": 66,
    "postedAt": "2026-12-13T05:37:16.000Z",
-   "ageHours": 185,
+   "ageHours": 209,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -306,7 +278,7 @@
    "comments": 341,
    "shares": 188,
    "postedAt": "2026-10-13T01:25:40.000Z",
-   "ageHours": 1653,
+   "ageHours": 1677,
    "region": "domestic",
    "flags": [
     "abs",
@@ -335,7 +307,7 @@
    "comments": 86,
    "shares": 1674,
    "postedAt": "2026-10-14T07:14:19.000Z",
-   "ageHours": 1623,
+   "ageHours": 1647,
    "region": "domestic",
    "flags": [
     "abs",
@@ -364,7 +336,7 @@
    "comments": 108,
    "shares": 2119,
    "postedAt": "2026-11-25T13:57:33.000Z",
-   "ageHours": 608,
+   "ageHours": 632,
    "region": "domestic",
    "flags": [
     "abs",
@@ -393,7 +365,7 @@
    "comments": 17,
    "shares": 103,
    "postedAt": "2026-09-11T15:02:13.000Z",
-   "ageHours": 2407,
+   "ageHours": 2431,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -421,7 +393,7 @@
    "comments": 23,
    "shares": 39,
    "postedAt": "2026-12-06T08:02:39.000Z",
-   "ageHours": 350,
+   "ageHours": 374,
    "region": "domestic",
    "flags": [
     "abs",
@@ -450,7 +422,7 @@
    "comments": 95,
    "shares": 472,
    "postedAt": "2026-10-01T11:34:29.000Z",
-   "ageHours": 1931,
+   "ageHours": 1955,
    "region": "domestic",
    "flags": [
     "abs",
@@ -479,7 +451,7 @@
    "comments": 7,
    "shares": 9,
    "postedAt": "2026-12-04T09:34:47.000Z",
-   "ageHours": 397,
+   "ageHours": 421,
    "region": "domestic",
    "flags": [
     "abs",
@@ -496,6 +468,34 @@
    "firstSeen": "2026-12-16"
   },
   {
+   "key": "tiktok:7712062248092568838",
+   "platform": "tiktok",
+   "embedId": "7712062248092568838",
+   "url": "https://www.tiktok.com/@gomanan054/video/7712062248092568838",
+   "title": "🫧같이 메이크업 지워보자고🧖🏻‍♀️ #나이트루틴#피부관리#스킨케어#겨울철피부관리법 #클렌징",
+   "author": "gomanan054",
+   "followers": 544800,
+   "views": 522600,
+   "likes": 25000,
+   "comments": 189,
+   "shares": 448,
+   "postedAt": "2026-11-25T11:00:24.000Z",
+   "ageHours": 635,
+   "region": "domestic",
+   "flags": [
+    "abs"
+   ],
+   "ratio": 1.0,
+   "medianX": null,
+   "tier": "🔥",
+   "score": 23.9,
+   "source": "tiktok:스킨케어",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o48ISfXGxAbjDNAIAfhEAGEovDDFE5ymW4fFAA~tplv-tiktokx-origin.image?dr=9636&x-expires=1798063200&x-signature=PrTodWts0TsOluQb8aT5L41kjb4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "firstSeen": "2026-12-22"
+  },
+  {
    "key": "tiktok:7704571336902921492",
    "platform": "tiktok",
    "embedId": "7704571336902921492",
@@ -508,7 +508,7 @@
    "comments": 72,
    "shares": 237,
    "postedAt": "2026-11-05T06:31:48.000Z",
-   "ageHours": 1096,
+   "ageHours": 1120,
    "region": "domestic",
    "flags": [
     "abs",
@@ -531,13 +531,13 @@
    "url": "https://www.tiktok.com/@binibeen_/video/7699803341857049864",
    "title": "수다 떨면서 잘 준비해요 🌙 립밤 에뛰드 진저슈가 오버나이트 립 마스크 토너 닥터상떼 아줄렌 수더 토너 세럼 매드 스킨케어 레드니스 레스큐 세럼",
    "author": "binibeen_",
-   "followers": 658100,
-   "views": 368400,
-   "likes": 45400,
-   "comments": 225,
-   "shares": 1044,
+   "followers": 731800,
+   "views": 433700,
+   "likes": 54100,
+   "comments": 248,
+   "shares": 1263,
    "postedAt": "2026-10-23T10:09:35.000Z",
-   "ageHours": 1404,
+   "ageHours": 1428,
    "region": "domestic",
    "flags": [
     "abs"
@@ -545,11 +545,11 @@
    "ratio": 0.6,
    "medianX": null,
    "tier": "🔥",
-   "score": 18.9,
+   "score": 21.2,
    "source": "tiktok:스킨케어",
    "isAd": false,
    "adKind": "",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oUGE0Z8LIPoEcE2CD2rDfBWRJdAFAAzgAemqQj~tplv-tiktokx-origin.image?dr=9636&x-expires=1795384800&x-signature=xJRVC9JhKqmw8uojOpbafaMzlcY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oUGE0Z8LIPoEcE2CD2rDfBWRJdAFAAzgAemqQj~tplv-tiktokx-origin.image?dr=9636&x-expires=1798063200&x-signature=tSAhMr4fwPXecxscAkGW5sIQVT0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
    "firstSeen": "2026-11-16"
   },
   {
@@ -565,7 +565,7 @@
    "comments": 56,
    "shares": 108,
    "postedAt": "2026-10-16T08:52:10.000Z",
-   "ageHours": 1573,
+   "ageHours": 1597,
    "region": "domestic",
    "flags": [
     "abs"
@@ -593,7 +593,7 @@
    "comments": 357,
    "shares": 78,
    "postedAt": "2026-10-13T12:47:43.000Z",
-   "ageHours": 1642,
+   "ageHours": 1666,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -621,7 +621,7 @@
    "comments": 176,
    "shares": 9,
    "postedAt": "2026-10-31T05:29:36.000Z",
-   "ageHours": 1217,
+   "ageHours": 1241,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -649,7 +649,7 @@
    "comments": 585,
    "shares": 4680,
    "postedAt": "2026-11-22T06:22:30.000Z",
-   "ageHours": 688,
+   "ageHours": 712,
    "region": "domestic",
    "flags": [
     "abs"
@@ -677,7 +677,7 @@
    "comments": 480,
    "shares": 4161,
    "postedAt": "2026-11-22T06:31:09.000Z",
-   "ageHours": 688,
+   "ageHours": 712,
    "region": "domestic",
    "flags": [
     "abs"
@@ -705,7 +705,7 @@
    "comments": 16,
    "shares": 66,
    "postedAt": "2026-11-26T13:12:52.000Z",
-   "ageHours": 585,
+   "ageHours": 609,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -733,7 +733,7 @@
    "comments": 36,
    "shares": 138,
    "postedAt": "2026-11-05T12:02:38.000Z",
-   "ageHours": 1090,
+   "ageHours": 1114,
    "region": "domestic",
    "flags": [
     "abs",
@@ -762,7 +762,7 @@
    "comments": 27,
    "shares": 227,
    "postedAt": "2026-10-29T14:06:35.000Z",
-   "ageHours": 1256,
+   "ageHours": 1280,
    "region": "domestic",
    "flags": [
     "abs"
@@ -790,7 +790,7 @@
    "comments": 12,
    "shares": 19,
    "postedAt": "2026-10-04T09:12:27.000Z",
-   "ageHours": 1861,
+   "ageHours": 1885,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -818,7 +818,7 @@
    "comments": 80,
    "shares": 426,
    "postedAt": "2026-10-21T10:13:47.000Z",
-   "ageHours": 1452,
+   "ageHours": 1476,
    "region": "domestic",
    "flags": [
     "abs"
@@ -846,7 +846,7 @@
    "comments": 130,
    "shares": 213,
    "postedAt": "2026-11-16T10:24:01.000Z",
-   "ageHours": 828,
+   "ageHours": 852,
    "region": "domestic",
    "flags": [
     "abs"
