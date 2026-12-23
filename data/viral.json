@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T22:20:01Z",
+ "generatedAt": "2026-12-23T22:20:01Z",
  "criteria": {
   "abs_views": 100000,
   "ratio_x": 5.0,
@@ -23,7 +23,7 @@
    "comments": 23,
    "shares": 23,
    "postedAt": "2026-12-02T18:47:12.000Z",
-   "ageHours": 484,
+   "ageHours": 508,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -39,6 +39,34 @@
    "firstSeen": "2026-12-08"
   },
   {
+   "key": "tiktok:7712654544286551302",
+   "platform": "tiktok",
+   "embedId": "7712654544286551302",
+   "url": "https://www.tiktok.com/@akrha75/video/7712654544286551302",
+   "title": "사용하기 편한 플라이어 하나만 있어도 다양한 작업에 유용합니다. #공구덕후 #작업도구 #생활공구 #유지보수 #fyp",
+   "author": "akrha75",
+   "followers": 37,
+   "views": 16300,
+   "likes": 129,
+   "comments": 6,
+   "shares": 16,
+   "postedAt": "2026-11-27T01:18:50.000Z",
+   "ageHours": 645,
+   "region": "domestic",
+   "flags": [
+    "ratio"
+   ],
+   "ratio": 440.5,
+   "medianX": null,
+   "tier": "🔥",
+   "score": 64.8,
+   "source": "tiktok:공구",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osWF3EB4IsRUYmymDfeGIINFrnZ2OD1JCDEgAB~tplv-tiktokx-origin.image?dr=9636&x-expires=1798236000&x-signature=pMzxK0Ng7QV7ohWQwHMGDz%2BdzO4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "key": "tiktok:7713088007393365266",
    "platform": "tiktok",
    "embedId": "7713088007393365266",
@@ -51,7 +79,7 @@
    "comments": 14,
    "shares": 238,
    "postedAt": "2026-11-28T05:21:00.000Z",
-   "ageHours": 593,
+   "ageHours": 617,
    "region": "domestic",
    "flags": [
     "abs",
@@ -80,7 +108,7 @@
    "comments": 5,
    "shares": 64,
    "postedAt": "2026-11-09T08:41:31.000Z",
-   "ageHours": 1046,
+   "ageHours": 1070,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -108,7 +136,7 @@
    "comments": 12,
    "shares": 68,
    "postedAt": "2026-10-09T04:31:17.000Z",
-   "ageHours": 1794,
+   "ageHours": 1818,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -136,7 +164,7 @@
    "comments": 576,
    "shares": 3765,
    "postedAt": "2026-11-30T13:33:34.000Z",
-   "ageHours": 537,
+   "ageHours": 561,
    "region": "global",
    "flags": [
     "abs"
@@ -164,7 +192,7 @@
    "comments": 3008,
    "shares": 11600,
    "postedAt": "2026-11-13T14:26:39.000Z",
-   "ageHours": 944,
+   "ageHours": 968,
    "region": "global",
    "flags": [
     "abs",
@@ -193,7 +221,7 @@
    "comments": 210,
    "shares": 489,
    "postedAt": "2026-09-30T09:00:00.000Z",
-   "ageHours": 2005,
+   "ageHours": 2029,
    "region": "global",
    "flags": [
     "abs",
@@ -222,7 +250,7 @@
    "comments": 605,
    "shares": 3951,
    "postedAt": "2026-10-07T11:05:36.000Z",
-   "ageHours": 1835,
+   "ageHours": 1859,
    "region": "domestic",
    "flags": [
     "abs"
@@ -238,34 +266,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "key": "tiktok:7718658485595983110",
-   "platform": "tiktok",
-   "embedId": "7718658485595983110",
-   "url": "https://www.tiktok.com/@yeopzip_unni/video/7718658485595983110",
-   "title": "❤️언니들~❤️ 1차 공구마감하고 아직 까지도 끊임없는 스웰 문의~❤️ 기다리시는 분들이 진짜 많아서 어렵게 부탁해 급급 2차 일정 만들어왔어요",
-   "author": "yeopzip_unni",
-   "followers": 972,
-   "views": 71600,
-   "likes": 780,
-   "comments": 410,
-   "shares": 66,
-   "postedAt": "2026-12-13T05:37:16.000Z",
-   "ageHours": 233,
-   "region": "domestic",
-   "flags": [
-    "ratio"
-   ],
-   "ratio": 73.7,
-   "medianX": null,
-   "tier": "🔥",
-   "score": 38.9,
-   "source": "tiktok:공구",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIAQAIBAj4uIWALeeAePAFwEbCDGIELN4UbDsl~tplv-tiktokx-origin.image?dr=9636&x-expires=1797458400&x-signature=MnewcIpNgREBUcSDG0GGwpWj6JY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
-   "firstSeen": "2026-12-15"
-  },
-  {
    "key": "tiktok:7712107913615117588",
    "platform": "tiktok",
    "embedId": "7712107913615117588",
@@ -278,7 +278,7 @@
    "comments": 232,
    "shares": 4911,
    "postedAt": "2026-11-25T13:57:33.000Z",
-   "ageHours": 656,
+   "ageHours": 680,
    "region": "domestic",
    "flags": [
     "abs",
@@ -295,6 +295,62 @@
    "firstSeen": "2026-12-01"
   },
   {
+   "key": "tiktok:7718658485595983110",
+   "platform": "tiktok",
+   "embedId": "7718658485595983110",
+   "url": "https://www.tiktok.com/@yeopzip_unni/video/7718658485595983110",
+   "title": "❤️언니들~❤️ 1차 공구마감하고 아직 까지도 끊임없는 스웰 문의~❤️ 기다리시는 분들이 진짜 많아서 어렵게 부탁해 급급 2차 일정 만들어왔어요",
+   "author": "yeopzip_unni",
+   "followers": 1113,
+   "views": 81000,
+   "likes": 986,
+   "comments": 453,
+   "shares": 81,
+   "postedAt": "2026-12-13T05:37:16.000Z",
+   "ageHours": 257,
+   "region": "domestic",
+   "flags": [
+    "ratio"
+   ],
+   "ratio": 72.8,
+   "medianX": null,
+   "tier": "🔥",
+   "score": 38.8,
+   "source": "tiktok:공구",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIAQAIBAj4uIWALeeAePAFwEbCDGIELN4UbDsl~tplv-tiktokx-origin.image?dr=9636&x-expires=1798236000&x-signature=rimSKQtxDoBfKc%2BApLuF1PFEsp8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "key": "tiktok:7717510156623351060",
+   "platform": "tiktok",
+   "embedId": "7717510156623351060",
+   "url": "https://www.tiktok.com/@hanewz4/video/7717510156623351060",
+   "title": "레스트필드 5차 기획전 OPEN! ~12/17 ✅특가링크 원하시면 댓글 달아주세요! 정말 어렵게 준비한 5차 공구🔥 많은 분들이 재공구 요청해주",
+   "author": "hanewz4",
+   "followers": 1603,
+   "views": 87400,
+   "likes": 1679,
+   "comments": 286,
+   "shares": 177,
+   "postedAt": "2026-12-10T03:21:08.000Z",
+   "ageHours": 331,
+   "region": "domestic",
+   "flags": [
+    "ratio"
+   ],
+   "ratio": 54.5,
+   "medianX": null,
+   "tier": "🔥",
+   "score": 34.6,
+   "source": "tiktok:공구",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIAAJowzIEEodv0pvYaiBaBnqKi3AAxwoAGAa~tplv-tiktokx-origin.image?dr=9636&x-expires=1798236000&x-signature=Bim93d8Xk3aPHYlIM70M%2BL9W%2Bjc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "firstSeen": "2026-12-24"
+  },
+  {
    "key": "tiktok:7695957469419293973",
    "platform": "tiktok",
    "embedId": "7695957469419293973",
@@ -307,7 +363,7 @@
    "comments": 341,
    "shares": 188,
    "postedAt": "2026-10-13T01:25:40.000Z",
-   "ageHours": 1701,
+   "ageHours": 1725,
    "region": "domestic",
    "flags": [
     "abs",
@@ -336,7 +392,7 @@
    "comments": 86,
    "shares": 1674,
    "postedAt": "2026-10-14T07:14:19.000Z",
-   "ageHours": 1671,
+   "ageHours": 1695,
    "region": "domestic",
    "flags": [
     "abs",
@@ -353,34 +409,6 @@
    "firstSeen": "2026-10-26"
   },
   {
-   "key": "tiktok:7684293190479940884",
-   "platform": "tiktok",
-   "embedId": "7684293190479940884",
-   "url": "https://www.tiktok.com/@ga.5x_y/video/7684293190479940884",
-   "title": "짱예뻐! #여리핏 #11 #추천 #협찬 #교복 @무센트",
-   "author": "ga.5x_y",
-   "followers": 1858,
-   "views": 63200,
-   "likes": 1678,
-   "comments": 17,
-   "shares": 103,
-   "postedAt": "2026-09-11T15:02:13.000Z",
-   "ageHours": 2455,
-   "region": "domestic",
-   "flags": [
-    "ratio"
-   ],
-   "ratio": 34.0,
-   "medianX": null,
-   "tier": "🔥",
-   "score": 27.8,
-   "source": "tiktok:협찬",
-   "isAd": true,
-   "adKind": "caption",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osfkGefpRIUwQfLLoAqALJ4IIhGFAAJkFGRAHo~tplv-tiktokx-origin.image?dr=9636&x-expires=1794520800&x-signature=q6s3wqlcu4H4kjLcfJMZfHVW1Ds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "firstSeen": "2026-10-24"
-  },
-  {
    "key": "tiktok:7716098373962484999",
    "platform": "tiktok",
    "embedId": "7716098373962484999",
@@ -393,7 +421,7 @@
    "comments": 23,
    "shares": 39,
    "postedAt": "2026-12-06T08:02:39.000Z",
-   "ageHours": 398,
+   "ageHours": 422,
    "region": "domestic",
    "flags": [
     "abs",
@@ -410,35 +438,6 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "key": "tiktok:7691661337906187528",
-   "platform": "tiktok",
-   "embedId": "7691661337906187528",
-   "url": "https://www.tiktok.com/@_hxuil1/video/7691661337906187528",
-   "title": "현체 때 모입지#추천#키쇼르#협찬",
-   "author": "_hxuil1",
-   "followers": 10000,
-   "views": 299100,
-   "likes": 15800,
-   "comments": 95,
-   "shares": 472,
-   "postedAt": "2026-10-01T11:34:29.000Z",
-   "ageHours": 1979,
-   "region": "domestic",
-   "flags": [
-    "abs",
-    "ratio"
-   ],
-   "ratio": 29.9,
-   "medianX": null,
-   "tier": "🔥🔥",
-   "score": 25.9,
-   "source": "tiktok:협찬",
-   "isAd": true,
-   "adKind": "caption",
-   "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUWqoAfqfAl6G8HAQeSIFGiJQZ88QvoARf8AIM~tplv-tiktokx-origin.image?dr=14575&x-expires=1795212000&x-signature=43sx0TkOZP5voELMUDUR5UzJrds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
-   "firstSeen": "2026-10-24"
-  },
-  {
    "key": "tiktok:7715379953281584404",
    "platform": "tiktok",
    "embedId": "7715379953281584404",
@@ -451,7 +450,7 @@
    "comments": 7,
    "shares": 9,
    "postedAt": "2026-12-04T09:34:47.000Z",
-   "ageHours": 445,
+   "ageHours": 469,
    "region": "domestic",
    "flags": [
     "abs",
@@ -480,7 +479,7 @@
    "comments": 189,
    "shares": 448,
    "postedAt": "2026-11-25T11:00:24.000Z",
-   "ageHours": 659,
+   "ageHours": 683,
    "region": "domestic",
    "flags": [
     "abs"
@@ -508,7 +507,7 @@
    "comments": 72,
    "shares": 237,
    "postedAt": "2026-11-05T06:31:48.000Z",
-   "ageHours": 1144,
+   "ageHours": 1168,
    "region": "domestic",
    "flags": [
     "abs",
@@ -537,7 +536,7 @@
    "comments": 248,
    "shares": 1263,
    "postedAt": "2026-10-23T10:09:35.000Z",
-   "ageHours": 1452,
+   "ageHours": 1476,
    "region": "domestic",
    "flags": [
     "abs"
@@ -565,7 +564,7 @@
    "comments": 56,
    "shares": 108,
    "postedAt": "2026-10-16T08:52:10.000Z",
-   "ageHours": 1621,
+   "ageHours": 1645,
    "region": "domestic",
    "flags": [
     "abs"
@@ -593,7 +592,7 @@
    "comments": 357,
    "shares": 78,
    "postedAt": "2026-10-13T12:47:43.000Z",
-   "ageHours": 1690,
+   "ageHours": 1714,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -621,7 +620,7 @@
    "comments": 176,
    "shares": 9,
    "postedAt": "2026-10-31T05:29:36.000Z",
-   "ageHours": 1265,
+   "ageHours": 1289,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -649,7 +648,7 @@
    "comments": 585,
    "shares": 4680,
    "postedAt": "2026-11-22T06:22:30.000Z",
-   "ageHours": 736,
+   "ageHours": 760,
    "region": "domestic",
    "flags": [
     "abs"
@@ -677,7 +676,7 @@
    "comments": 480,
    "shares": 4161,
    "postedAt": "2026-11-22T06:31:09.000Z",
-   "ageHours": 736,
+   "ageHours": 760,
    "region": "domestic",
    "flags": [
     "abs"
@@ -705,7 +704,7 @@
    "comments": 16,
    "shares": 66,
    "postedAt": "2026-11-26T13:12:52.000Z",
-   "ageHours": 633,
+   "ageHours": 657,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -733,7 +732,7 @@
    "comments": 36,
    "shares": 138,
    "postedAt": "2026-11-05T12:02:38.000Z",
-   "ageHours": 1138,
+   "ageHours": 1162,
    "region": "domestic",
    "flags": [
     "abs",
@@ -762,7 +761,7 @@
    "comments": 27,
    "shares": 227,
    "postedAt": "2026-10-29T14:06:35.000Z",
-   "ageHours": 1304,
+   "ageHours": 1328,
    "region": "domestic",
    "flags": [
     "abs"
@@ -790,7 +789,7 @@
    "comments": 12,
    "shares": 19,
    "postedAt": "2026-10-04T09:12:27.000Z",
-   "ageHours": 1909,
+   "ageHours": 1933,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -818,7 +817,7 @@
    "comments": 80,
    "shares": 426,
    "postedAt": "2026-10-21T10:13:47.000Z",
-   "ageHours": 1500,
+   "ageHours": 1524,
    "region": "domestic",
    "flags": [
     "abs"
@@ -846,7 +845,7 @@
    "comments": 130,
    "shares": 213,
    "postedAt": "2026-11-16T10:24:01.000Z",
-   "ageHours": 876,
+   "ageHours": 900,
    "region": "domestic",
    "flags": [
     "abs"
