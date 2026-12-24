@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T22:20:01Z",
+ "generatedAt": "2026-12-24T22:20:02Z",
  "criteria": {
   "abs_views": 100000,
   "ratio_x": 5.0,
@@ -23,7 +23,7 @@
    "comments": 23,
    "shares": 23,
    "postedAt": "2026-12-02T18:47:12.000Z",
-   "ageHours": 508,
+   "ageHours": 532,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -51,7 +51,7 @@
    "comments": 6,
    "shares": 16,
    "postedAt": "2026-11-27T01:18:50.000Z",
-   "ageHours": 645,
+   "ageHours": 669,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -79,7 +79,7 @@
    "comments": 14,
    "shares": 238,
    "postedAt": "2026-11-28T05:21:00.000Z",
-   "ageHours": 617,
+   "ageHours": 641,
    "region": "domestic",
    "flags": [
     "abs",
@@ -108,7 +108,7 @@
    "comments": 5,
    "shares": 64,
    "postedAt": "2026-11-09T08:41:31.000Z",
-   "ageHours": 1070,
+   "ageHours": 1094,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -136,7 +136,7 @@
    "comments": 12,
    "shares": 68,
    "postedAt": "2026-10-09T04:31:17.000Z",
-   "ageHours": 1818,
+   "ageHours": 1842,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -164,7 +164,7 @@
    "comments": 576,
    "shares": 3765,
    "postedAt": "2026-11-30T13:33:34.000Z",
-   "ageHours": 561,
+   "ageHours": 585,
    "region": "global",
    "flags": [
     "abs"
@@ -192,7 +192,7 @@
    "comments": 3008,
    "shares": 11600,
    "postedAt": "2026-11-13T14:26:39.000Z",
-   "ageHours": 968,
+   "ageHours": 992,
    "region": "global",
    "flags": [
     "abs",
@@ -221,7 +221,7 @@
    "comments": 210,
    "shares": 489,
    "postedAt": "2026-09-30T09:00:00.000Z",
-   "ageHours": 2029,
+   "ageHours": 2053,
    "region": "global",
    "flags": [
     "abs",
@@ -250,7 +250,7 @@
    "comments": 605,
    "shares": 3951,
    "postedAt": "2026-10-07T11:05:36.000Z",
-   "ageHours": 1859,
+   "ageHours": 1883,
    "region": "domestic",
    "flags": [
     "abs"
@@ -278,7 +278,7 @@
    "comments": 232,
    "shares": 4911,
    "postedAt": "2026-11-25T13:57:33.000Z",
-   "ageHours": 680,
+   "ageHours": 704,
    "region": "domestic",
    "flags": [
     "abs",
@@ -307,7 +307,7 @@
    "comments": 453,
    "shares": 81,
    "postedAt": "2026-12-13T05:37:16.000Z",
-   "ageHours": 257,
+   "ageHours": 281,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -323,6 +323,34 @@
    "firstSeen": "2026-12-15"
   },
   {
+   "key": "tiktok:7721998186574908690",
+   "platform": "tiktok",
+   "embedId": "7721998186574908690",
+   "url": "https://www.tiktok.com/@dorememe0/video/7721998186574908690",
+   "title": "평생 협찬 제안을 거절한 이유 #프로미스나인 #이채영 #이나경",
+   "author": "dorememe0",
+   "followers": 1502,
+   "views": 87100,
+   "likes": 1764,
+   "comments": 5,
+   "shares": 17,
+   "postedAt": "2026-12-22T05:37:11.000Z",
+   "ageHours": 65,
+   "region": "domestic",
+   "flags": [
+    "ratio"
+   ],
+   "ratio": 58.0,
+   "medianX": null,
+   "tier": "🔥",
+   "score": 35.5,
+   "source": "tiktok:협찬",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ocNDlGqIQAQfehAR8GGIkyGAfIBGAALYsUJbme~tplv-tiktokx-origin.image?dr=10395&x-expires=1798322400&x-signature=KIAMR309OA%2BGALm1IODNkc0JA7A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+   "firstSeen": "2026-12-25"
+  },
+  {
    "key": "tiktok:7717510156623351060",
    "platform": "tiktok",
    "embedId": "7717510156623351060",
@@ -335,7 +363,7 @@
    "comments": 286,
    "shares": 177,
    "postedAt": "2026-12-10T03:21:08.000Z",
-   "ageHours": 331,
+   "ageHours": 355,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -363,7 +391,7 @@
    "comments": 341,
    "shares": 188,
    "postedAt": "2026-10-13T01:25:40.000Z",
-   "ageHours": 1725,
+   "ageHours": 1749,
    "region": "domestic",
    "flags": [
     "abs",
@@ -392,7 +420,7 @@
    "comments": 86,
    "shares": 1674,
    "postedAt": "2026-10-14T07:14:19.000Z",
-   "ageHours": 1695,
+   "ageHours": 1719,
    "region": "domestic",
    "flags": [
     "abs",
@@ -421,7 +449,7 @@
    "comments": 23,
    "shares": 39,
    "postedAt": "2026-12-06T08:02:39.000Z",
-   "ageHours": 422,
+   "ageHours": 446,
    "region": "domestic",
    "flags": [
     "abs",
@@ -450,7 +478,7 @@
    "comments": 7,
    "shares": 9,
    "postedAt": "2026-12-04T09:34:47.000Z",
-   "ageHours": 469,
+   "ageHours": 493,
    "region": "domestic",
    "flags": [
     "abs",
@@ -479,7 +507,7 @@
    "comments": 189,
    "shares": 448,
    "postedAt": "2026-11-25T11:00:24.000Z",
-   "ageHours": 683,
+   "ageHours": 707,
    "region": "domestic",
    "flags": [
     "abs"
@@ -507,7 +535,7 @@
    "comments": 72,
    "shares": 237,
    "postedAt": "2026-11-05T06:31:48.000Z",
-   "ageHours": 1168,
+   "ageHours": 1192,
    "region": "domestic",
    "flags": [
     "abs",
@@ -536,7 +564,7 @@
    "comments": 248,
    "shares": 1263,
    "postedAt": "2026-10-23T10:09:35.000Z",
-   "ageHours": 1476,
+   "ageHours": 1500,
    "region": "domestic",
    "flags": [
     "abs"
@@ -564,7 +592,7 @@
    "comments": 56,
    "shares": 108,
    "postedAt": "2026-10-16T08:52:10.000Z",
-   "ageHours": 1645,
+   "ageHours": 1669,
    "region": "domestic",
    "flags": [
     "abs"
@@ -592,7 +620,7 @@
    "comments": 357,
    "shares": 78,
    "postedAt": "2026-10-13T12:47:43.000Z",
-   "ageHours": 1714,
+   "ageHours": 1738,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -620,7 +648,7 @@
    "comments": 176,
    "shares": 9,
    "postedAt": "2026-10-31T05:29:36.000Z",
-   "ageHours": 1289,
+   "ageHours": 1313,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -648,7 +676,7 @@
    "comments": 585,
    "shares": 4680,
    "postedAt": "2026-11-22T06:22:30.000Z",
-   "ageHours": 760,
+   "ageHours": 784,
    "region": "domestic",
    "flags": [
     "abs"
@@ -676,7 +704,7 @@
    "comments": 480,
    "shares": 4161,
    "postedAt": "2026-11-22T06:31:09.000Z",
-   "ageHours": 760,
+   "ageHours": 784,
    "region": "domestic",
    "flags": [
     "abs"
@@ -704,7 +732,7 @@
    "comments": 16,
    "shares": 66,
    "postedAt": "2026-11-26T13:12:52.000Z",
-   "ageHours": 657,
+   "ageHours": 681,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -720,6 +748,35 @@
    "firstSeen": "2026-12-03"
   },
   {
+   "key": "tiktok:7720589825430277397",
+   "platform": "tiktok",
+   "embedId": "7720589825430277397",
+   "url": "https://www.tiktok.com/@roundcandy/video/7720589825430277397",
+   "title": "[협찬] 영상 올리자마자 반응 난리 난 오렌즈 신상 렌즈! 🫶🏻 오렌즈 밀키넛 (크림브라운 & 크림블랙) 데일리로 활용하기 좋은 컬러 2종✌🏻 ",
+   "author": "roundcandy",
+   "followers": 24300,
+   "views": 126000,
+   "likes": 3911,
+   "comments": 175,
+   "shares": 196,
+   "postedAt": "2026-12-18T10:31:55.000Z",
+   "ageHours": 156,
+   "region": "domestic",
+   "flags": [
+    "abs",
+    "ratio"
+   ],
+   "ratio": 5.2,
+   "medianX": null,
+   "tier": "🔥🔥",
+   "score": 3.3,
+   "source": "tiktok:협찬",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oQn5lAppoqAyliI1wkifAAwDXCwZX9IRIyByCL~tplv-tiktokx-origin.image?dr=10395&x-expires=1798322400&x-signature=5jv3piYvttlKgEYarKzOVTR2A9g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+   "firstSeen": "2026-12-25"
+  },
+  {
    "key": "tiktok:7704656593555606792",
    "platform": "tiktok",
    "embedId": "7704656593555606792",
@@ -732,7 +789,7 @@
    "comments": 36,
    "shares": 138,
    "postedAt": "2026-11-05T12:02:38.000Z",
-   "ageHours": 1162,
+   "ageHours": 1186,
    "region": "domestic",
    "flags": [
     "abs",
@@ -761,7 +818,7 @@
    "comments": 27,
    "shares": 227,
    "postedAt": "2026-10-29T14:06:35.000Z",
-   "ageHours": 1328,
+   "ageHours": 1352,
    "region": "domestic",
    "flags": [
     "abs"
@@ -789,7 +846,7 @@
    "comments": 12,
    "shares": 19,
    "postedAt": "2026-10-04T09:12:27.000Z",
-   "ageHours": 1933,
+   "ageHours": 1957,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -817,7 +874,7 @@
    "comments": 80,
    "shares": 426,
    "postedAt": "2026-10-21T10:13:47.000Z",
-   "ageHours": 1524,
+   "ageHours": 1548,
    "region": "domestic",
    "flags": [
     "abs"
@@ -845,7 +902,7 @@
    "comments": 130,
    "shares": 213,
    "postedAt": "2026-11-16T10:24:01.000Z",
-   "ageHours": 900,
+   "ageHours": 924,
    "region": "domestic",
    "flags": [
     "abs"
