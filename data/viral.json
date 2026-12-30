@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T22:20:02Z",
+ "generatedAt": "2026-12-30T22:20:01Z",
  "criteria": {
   "abs_views": 100000,
   "ratio_x": 5.0,
@@ -23,7 +23,7 @@
    "comments": 29,
    "shares": 218,
    "postedAt": "2026-12-18T09:04:35.000Z",
-   "ageHours": 277,
+   "ageHours": 301,
    "region": "domestic",
    "flags": [
     "abs",
@@ -40,6 +40,35 @@
    "firstSeen": "2026-12-29"
   },
   {
+   "key": "tiktok:7722340827623722248",
+   "platform": "tiktok",
+   "embedId": "7722340827623722248",
+   "url": "https://www.tiktok.com/@achi.log/video/7722340827623722248",
+   "title": "チェウォンの夜のリアルスキンケア #洗顔 #毛穴 #スキンケア #美容 #美肌 #毛穴ケア",
+   "author": "achi.log",
+   "followers": 452,
+   "views": 342100,
+   "likes": 10700,
+   "comments": 19,
+   "shares": 80,
+   "postedAt": "2026-12-28T11:00:00.000Z",
+   "ageHours": 59,
+   "region": "global",
+   "flags": [
+    "abs",
+    "ratio"
+   ],
+   "ratio": 756.9,
+   "medianX": null,
+   "tier": "🔥🔥",
+   "score": 72.7,
+   "source": "tiktok:스킨케어",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p19-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/ostQgRKImaAiBerUuF0CCxEAWDgAfUA2VACQBU~tplv-tiktokx-origin.image?dr=10395&x-expires=1798840800&x-signature=cuthWuLnSVp860giCDzBtE2DWvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+   "firstSeen": "2026-12-31"
+  },
+  {
    "key": "tiktok:7703252194950188302",
    "platform": "tiktok",
    "embedId": "7703252194950188302",
@@ -52,7 +81,7 @@
    "comments": 1397,
    "shares": 148200,
    "postedAt": "2026-11-01T17:13:10.000Z",
-   "ageHours": 1397,
+   "ageHours": 1421,
    "region": "global",
    "flags": [
     "abs",
@@ -81,7 +110,7 @@
    "comments": 23,
    "shares": 23,
    "postedAt": "2026-12-02T18:47:12.000Z",
-   "ageHours": 652,
+   "ageHours": 676,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -109,7 +138,7 @@
    "comments": 6,
    "shares": 16,
    "postedAt": "2026-11-27T01:18:50.000Z",
-   "ageHours": 789,
+   "ageHours": 813,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -137,7 +166,7 @@
    "comments": 14,
    "shares": 238,
    "postedAt": "2026-11-28T05:21:00.000Z",
-   "ageHours": 761,
+   "ageHours": 785,
    "region": "domestic",
    "flags": [
     "abs",
@@ -166,7 +195,7 @@
    "comments": 5,
    "shares": 64,
    "postedAt": "2026-11-09T08:41:31.000Z",
-   "ageHours": 1214,
+   "ageHours": 1238,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -194,7 +223,7 @@
    "comments": 2423,
    "shares": 81900,
    "postedAt": "2026-11-05T14:00:00.000Z",
-   "ageHours": 1304,
+   "ageHours": 1328,
    "region": "global",
    "flags": [
     "abs",
@@ -223,7 +252,7 @@
    "comments": 12,
    "shares": 68,
    "postedAt": "2026-10-09T04:31:17.000Z",
-   "ageHours": 1962,
+   "ageHours": 1986,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -239,34 +268,6 @@
    "firstSeen": "2026-11-02"
   },
   {
-   "key": "tiktok:7713957125155753222",
-   "platform": "tiktok",
-   "embedId": "7713957125155753222",
-   "url": "https://www.tiktok.com/@motokano._.29/video/7713957125155753222",
-   "title": "仕事終わりに彼氏とデートする日のメイク👩🏻‍💻♡ 🆕アイテム多めで楽しかった✧*｡ #圧倒的彼女感 #デートメイク #makeuptutorial",
-   "author": "motokano._.29",
-   "followers": 616800,
-   "views": 2000000,
-   "likes": 126800,
-   "comments": 576,
-   "shares": 3765,
-   "postedAt": "2026-11-30T13:33:34.000Z",
-   "ageHours": 705,
-   "region": "global",
-   "flags": [
-    "abs"
-   ],
-   "ratio": 3.2,
-   "medianX": null,
-   "tier": "🔥",
-   "score": 43.4,
-   "source": "tiktok:메이크업",
-   "isAd": false,
-   "adKind": "",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8rEAqUaIA26CfdEEtATQBASARFa0cfP6ghDmE~tplv-tiktokx-origin.image?dr=9636&x-expires=1798149600&x-signature=WCmsa4d3dVWLiwUbMyiwT1bKTrA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-   "firstSeen": "2026-12-23"
-  },
-  {
    "key": "tiktok:7712107913615117588",
    "platform": "tiktok",
    "embedId": "7712107913615117588",
@@ -279,7 +280,7 @@
    "comments": 232,
    "shares": 4911,
    "postedAt": "2026-11-25T13:57:33.000Z",
-   "ageHours": 824,
+   "ageHours": 848,
    "region": "domestic",
    "flags": [
     "abs",
@@ -308,7 +309,7 @@
    "comments": 453,
    "shares": 81,
    "postedAt": "2026-12-13T05:37:16.000Z",
-   "ageHours": 401,
+   "ageHours": 425,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -336,7 +337,7 @@
    "comments": 5,
    "shares": 17,
    "postedAt": "2026-12-22T05:37:11.000Z",
-   "ageHours": 185,
+   "ageHours": 209,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -364,7 +365,7 @@
    "comments": 286,
    "shares": 177,
    "postedAt": "2026-12-10T03:21:08.000Z",
-   "ageHours": 475,
+   "ageHours": 499,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -380,6 +381,34 @@
    "firstSeen": "2026-12-24"
   },
   {
+   "key": "tiktok:7724192512138562824",
+   "platform": "tiktok",
+   "embedId": "7724192512138562824",
+   "url": "https://www.tiktok.com/@boksi__laegi/video/7724192512138562824",
+   "title": "[협찬] 아니!! 다이소에서 순금을 준다고...?! 💛 ⭐️ 바다포도에서 이번 다이소 스킨팩 1등을 기념해 개지리는 연말 이벤트 떴다🔥🔥 -바다",
+   "author": "boksi__laegi",
+   "followers": 671,
+   "views": 30100,
+   "likes": 677,
+   "comments": 27,
+   "shares": 264,
+   "postedAt": "2026-12-28T03:32:25.000Z",
+   "ageHours": 67,
+   "region": "domestic",
+   "flags": [
+    "ratio"
+   ],
+   "ratio": 44.9,
+   "medianX": null,
+   "tier": "🔥",
+   "score": 31.8,
+   "source": "tiktok:협찬",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oABqIAzEA2xXmgDHUBi2usAVipavxRYvYizIE~tplv-tiktokx-origin.image?dr=14575&x-expires=1798668000&x-signature=Q%2FJRhLbwew5cpRCu9T9QLlqXvFA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my",
+   "firstSeen": "2026-12-29"
+  },
+  {
    "key": "tiktok:7723789380363554069",
    "platform": "tiktok",
    "embedId": "7723789380363554069",
@@ -392,7 +421,7 @@
    "comments": 87,
    "shares": 48,
    "postedAt": "2026-12-27T01:27:45.000Z",
-   "ageHours": 69,
+   "ageHours": 93,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -420,7 +449,7 @@
    "comments": 23,
    "shares": 39,
    "postedAt": "2026-12-06T08:02:39.000Z",
-   "ageHours": 566,
+   "ageHours": 590,
    "region": "domestic",
    "flags": [
     "abs",
@@ -449,7 +478,7 @@
    "comments": 7,
    "shares": 9,
    "postedAt": "2026-12-04T09:34:47.000Z",
-   "ageHours": 613,
+   "ageHours": 637,
    "region": "domestic",
    "flags": [
     "abs",
@@ -478,7 +507,7 @@
    "comments": 189,
    "shares": 448,
    "postedAt": "2026-11-25T11:00:24.000Z",
-   "ageHours": 827,
+   "ageHours": 851,
    "region": "domestic",
    "flags": [
     "abs"
@@ -506,7 +535,7 @@
    "comments": 72,
    "shares": 237,
    "postedAt": "2026-11-05T06:31:48.000Z",
-   "ageHours": 1312,
+   "ageHours": 1336,
    "region": "domestic",
    "flags": [
     "abs",
@@ -535,7 +564,7 @@
    "comments": 248,
    "shares": 1263,
    "postedAt": "2026-10-23T10:09:35.000Z",
-   "ageHours": 1620,
+   "ageHours": 1644,
    "region": "domestic",
    "flags": [
     "abs"
@@ -563,7 +592,7 @@
    "comments": 357,
    "shares": 78,
    "postedAt": "2026-10-13T12:47:43.000Z",
-   "ageHours": 1858,
+   "ageHours": 1882,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -591,7 +620,7 @@
    "comments": 176,
    "shares": 9,
    "postedAt": "2026-10-31T05:29:36.000Z",
-   "ageHours": 1433,
+   "ageHours": 1457,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -619,7 +648,7 @@
    "comments": 8,
    "shares": 14,
    "postedAt": "2026-12-09T07:39:30.000Z",
-   "ageHours": 495,
+   "ageHours": 519,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -647,7 +676,7 @@
    "comments": 585,
    "shares": 4680,
    "postedAt": "2026-11-22T06:22:30.000Z",
-   "ageHours": 904,
+   "ageHours": 928,
    "region": "domestic",
    "flags": [
     "abs"
@@ -675,7 +704,7 @@
    "comments": 480,
    "shares": 4161,
    "postedAt": "2026-11-22T06:31:09.000Z",
-   "ageHours": 904,
+   "ageHours": 928,
    "region": "domestic",
    "flags": [
     "abs"
@@ -703,7 +732,7 @@
    "comments": 21,
    "shares": 143,
    "postedAt": "2026-12-08T10:41:01.000Z",
-   "ageHours": 516,
+   "ageHours": 540,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -731,7 +760,7 @@
    "comments": 16,
    "shares": 66,
    "postedAt": "2026-11-26T13:12:52.000Z",
-   "ageHours": 801,
+   "ageHours": 825,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -759,7 +788,7 @@
    "comments": 175,
    "shares": 196,
    "postedAt": "2026-12-18T10:31:55.000Z",
-   "ageHours": 276,
+   "ageHours": 300,
    "region": "domestic",
    "flags": [
     "abs",
@@ -788,7 +817,7 @@
    "comments": 36,
    "shares": 138,
    "postedAt": "2026-11-05T12:02:38.000Z",
-   "ageHours": 1306,
+   "ageHours": 1330,
    "region": "domestic",
    "flags": [
     "abs",
@@ -817,7 +846,7 @@
    "comments": 27,
    "shares": 227,
    "postedAt": "2026-10-29T14:06:35.000Z",
-   "ageHours": 1472,
+   "ageHours": 1496,
    "region": "domestic",
    "flags": [
     "abs"
@@ -845,7 +874,7 @@
    "comments": 130,
    "shares": 213,
    "postedAt": "2026-11-16T10:24:01.000Z",
-   "ageHours": 1044,
+   "ageHours": 1068,
    "region": "domestic",
    "flags": [
     "abs"
