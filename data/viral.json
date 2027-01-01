@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T22:20:01Z",
+ "generatedAt": "2027-01-01T22:20:02Z",
  "criteria": {
   "abs_views": 100000,
   "ratio_x": 5.0,
@@ -23,7 +23,7 @@
    "comments": 29,
    "shares": 218,
    "postedAt": "2026-12-18T09:04:35.000Z",
-   "ageHours": 325,
+   "ageHours": 349,
    "region": "domestic",
    "flags": [
     "abs",
@@ -52,7 +52,7 @@
    "comments": 19,
    "shares": 80,
    "postedAt": "2026-12-28T11:00:00.000Z",
-   "ageHours": 83,
+   "ageHours": 107,
    "region": "global",
    "flags": [
     "abs",
@@ -81,7 +81,7 @@
    "comments": 1397,
    "shares": 148200,
    "postedAt": "2026-11-01T17:13:10.000Z",
-   "ageHours": 1445,
+   "ageHours": 1469,
    "region": "global",
    "flags": [
     "abs",
@@ -110,7 +110,7 @@
    "comments": 23,
    "shares": 23,
    "postedAt": "2026-12-02T18:47:12.000Z",
-   "ageHours": 700,
+   "ageHours": 724,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -138,7 +138,7 @@
    "comments": 6,
    "shares": 16,
    "postedAt": "2026-11-27T01:18:50.000Z",
-   "ageHours": 837,
+   "ageHours": 861,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -166,7 +166,7 @@
    "comments": 14,
    "shares": 238,
    "postedAt": "2026-11-28T05:21:00.000Z",
-   "ageHours": 809,
+   "ageHours": 833,
    "region": "domestic",
    "flags": [
     "abs",
@@ -195,7 +195,7 @@
    "comments": 5,
    "shares": 64,
    "postedAt": "2026-11-09T08:41:31.000Z",
-   "ageHours": 1262,
+   "ageHours": 1286,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -223,7 +223,7 @@
    "comments": 2423,
    "shares": 81900,
    "postedAt": "2026-11-05T14:00:00.000Z",
-   "ageHours": 1352,
+   "ageHours": 1376,
    "region": "global",
    "flags": [
     "abs",
@@ -240,32 +240,32 @@
    "firstSeen": "2026-12-30"
   },
   {
-   "key": "tiktok:7694520757828799745",
+   "key": "tiktok:7720248304717810965",
    "platform": "tiktok",
-   "embedId": "7694520757828799745",
-   "url": "https://www.tiktok.com/@__the.sobok__/video/7694520757828799745",
-   "title": "[협찬] 마산 통술집에서 코끼리조개 수육까지 나오는 곳, 흔치 않습니다. 자산한의원 조금 아래 골목 안쪽에 숨어 있는 자산동 진가통술. 여기는 ",
-   "author": "__the.sobok__",
-   "followers": 93,
-   "views": 20600,
-   "likes": 188,
-   "comments": 12,
-   "shares": 68,
-   "postedAt": "2026-10-09T04:31:17.000Z",
-   "ageHours": 2010,
+   "embedId": "7720248304717810965",
+   "url": "https://www.tiktok.com/@bamboo__haus/video/7720248304717810965",
+   "title": "공구 𝙊𝙋𝙀𝙉🧡 프로필 링크로 달려오세요🏃‍♀️ ─────────────── 겨울에 그냥 러그 깔지 마세요🤍 탄소 온열러그 #공구예고 📍12/2",
+   "author": "bamboo__haus",
+   "followers": 377,
+   "views": 56600,
+   "likes": 493,
+   "comments": 566,
+   "shares": 83,
+   "postedAt": "2026-12-17T12:26:31.000Z",
+   "ageHours": 370,
    "region": "domestic",
    "flags": [
     "ratio"
    ],
-   "ratio": 221.5,
+   "ratio": 150.1,
    "medianX": null,
    "tier": "🔥",
-   "score": 54.9,
-   "source": "tiktok:협찬",
+   "score": 49.3,
+   "source": "tiktok:공구",
    "isAd": false,
    "adKind": "",
-   "thumb": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-p-0037/oEhIqeNIXATjGlWQDswIADCobDkLIBHfVDsber~tplv-tiktokx-origin.image?dr=10395&x-expires=1793743200&x-signature=ht%2BJq4jSOUk4%2F%2FmwZcdDt9auwbs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
-   "firstSeen": "2026-11-02"
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8iyfADIQ14BPFRVrPNUSJpEgIujBvhIOue9Eu~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=Hlon89TlY7lk2Dd1Og8HDP2PlDs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "firstSeen": "2027-01-02"
   },
   {
    "key": "tiktok:7718464271264402694",
@@ -280,7 +280,7 @@
    "comments": 62,
    "shares": 615,
    "postedAt": "2026-12-12T17:03:34.000Z",
-   "ageHours": 461,
+   "ageHours": 485,
    "region": "domestic",
    "flags": [
     "abs",
@@ -309,7 +309,7 @@
    "comments": 241,
    "shares": 5374,
    "postedAt": "2026-11-25T13:57:33.000Z",
-   "ageHours": 872,
+   "ageHours": 896,
    "region": "domestic",
    "flags": [
     "abs",
@@ -332,26 +332,55 @@
    "url": "https://www.tiktok.com/@yeopzip_unni/video/7718658485595983110",
    "title": "❤️언니들~❤️ 1차 공구마감하고 아직 까지도 끊임없는 스웰 문의~❤️ 기다리시는 분들이 진짜 많아서 어렵게 부탁해 급급 2차 일정 만들어왔어요",
    "author": "yeopzip_unni",
-   "followers": 1113,
-   "views": 81000,
-   "likes": 986,
-   "comments": 453,
-   "shares": 81,
+   "followers": 1130,
+   "views": 84800,
+   "likes": 1032,
+   "comments": 456,
+   "shares": 127,
    "postedAt": "2026-12-13T05:37:16.000Z",
-   "ageHours": 449,
+   "ageHours": 473,
    "region": "domestic",
    "flags": [
     "ratio"
    ],
-   "ratio": 72.8,
+   "ratio": 75.0,
    "medianX": null,
    "tier": "🔥",
-   "score": 38.8,
+   "score": 39.2,
    "source": "tiktok:공구",
    "isAd": false,
    "adKind": "",
-   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIAQAIBAj4uIWALeeAePAFwEbCDGIELN4UbDsl~tplv-tiktokx-origin.image?dr=9636&x-expires=1798236000&x-signature=rimSKQtxDoBfKc%2BApLuF1PFEsp8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIAQAIBAj4uIWALeeAePAFwEbCDGIELN4UbDsl~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=%2FjiI%2BAyaRNjeHb3kx9iTsmr97TM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "firstSeen": "2026-12-15"
+  },
+  {
+   "key": "tiktok:7722961877159955726",
+   "platform": "tiktok",
+   "embedId": "7722961877159955726",
+   "url": "https://www.tiktok.com/@user4692032151615/video/7722961877159955726",
+   "title": "악력기 대신 공구를 움켜쥐자 벌어진 일",
+   "author": "user4692032151615",
+   "followers": 2490,
+   "views": 149800,
+   "likes": 850,
+   "comments": 162,
+   "shares": 59,
+   "postedAt": "2026-12-24T19:56:44.000Z",
+   "ageHours": 194,
+   "region": "domestic",
+   "flags": [
+    "abs",
+    "ratio"
+   ],
+   "ratio": 60.2,
+   "medianX": null,
+   "tier": "🔥🔥",
+   "score": 36.0,
+   "source": "tiktok:공구",
+   "isAd": false,
+   "adKind": "",
+   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oQXCTLABEFoqACSABroqVpgAjEIefDyDQa8dSM~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=IHmf82Z9SO1CmZ4DdSVUzU9jhhA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "firstSeen": "2027-01-02"
   },
   {
    "key": "tiktok:7721998186574908690",
@@ -366,7 +395,7 @@
    "comments": 5,
    "shares": 17,
    "postedAt": "2026-12-22T05:37:11.000Z",
-   "ageHours": 233,
+   "ageHours": 257,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -394,7 +423,7 @@
    "comments": 286,
    "shares": 177,
    "postedAt": "2026-12-10T03:21:08.000Z",
-   "ageHours": 523,
+   "ageHours": 547,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -422,7 +451,7 @@
    "comments": 27,
    "shares": 264,
    "postedAt": "2026-12-28T03:32:25.000Z",
-   "ageHours": 91,
+   "ageHours": 115,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -450,7 +479,7 @@
    "comments": 87,
    "shares": 48,
    "postedAt": "2026-12-27T01:27:45.000Z",
-   "ageHours": 117,
+   "ageHours": 141,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -478,7 +507,7 @@
    "comments": 23,
    "shares": 39,
    "postedAt": "2026-12-06T08:02:39.000Z",
-   "ageHours": 614,
+   "ageHours": 638,
    "region": "domestic",
    "flags": [
     "abs",
@@ -507,7 +536,7 @@
    "comments": 7,
    "shares": 9,
    "postedAt": "2026-12-04T09:34:47.000Z",
-   "ageHours": 661,
+   "ageHours": 685,
    "region": "domestic",
    "flags": [
     "abs",
@@ -536,7 +565,7 @@
    "comments": 189,
    "shares": 448,
    "postedAt": "2026-11-25T11:00:24.000Z",
-   "ageHours": 875,
+   "ageHours": 899,
    "region": "domestic",
    "flags": [
     "abs"
@@ -564,7 +593,7 @@
    "comments": 72,
    "shares": 237,
    "postedAt": "2026-11-05T06:31:48.000Z",
-   "ageHours": 1360,
+   "ageHours": 1384,
    "region": "domestic",
    "flags": [
     "abs",
@@ -593,7 +622,7 @@
    "comments": 248,
    "shares": 1263,
    "postedAt": "2026-10-23T10:09:35.000Z",
-   "ageHours": 1668,
+   "ageHours": 1692,
    "region": "domestic",
    "flags": [
     "abs"
@@ -621,7 +650,7 @@
    "comments": 357,
    "shares": 78,
    "postedAt": "2026-10-13T12:47:43.000Z",
-   "ageHours": 1906,
+   "ageHours": 1930,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -649,7 +678,7 @@
    "comments": 176,
    "shares": 9,
    "postedAt": "2026-10-31T05:29:36.000Z",
-   "ageHours": 1481,
+   "ageHours": 1505,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -677,7 +706,7 @@
    "comments": 8,
    "shares": 14,
    "postedAt": "2026-12-09T07:39:30.000Z",
-   "ageHours": 543,
+   "ageHours": 567,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -705,7 +734,7 @@
    "comments": 585,
    "shares": 4680,
    "postedAt": "2026-11-22T06:22:30.000Z",
-   "ageHours": 952,
+   "ageHours": 976,
    "region": "domestic",
    "flags": [
     "abs"
@@ -733,7 +762,7 @@
    "comments": 480,
    "shares": 4161,
    "postedAt": "2026-11-22T06:31:09.000Z",
-   "ageHours": 952,
+   "ageHours": 976,
    "region": "domestic",
    "flags": [
     "abs"
@@ -755,25 +784,25 @@
    "url": "https://www.tiktok.com/@shop_life_home/video/7716881278481599751",
    "title": "제품정보>>프로필링크>>390번 검색 #공구세트",
    "author": "shop_life_home",
-   "followers": 8126,
-   "views": 56800,
-   "likes": 572,
-   "comments": 21,
-   "shares": 143,
+   "followers": 8184,
+   "views": 58200,
+   "likes": 581,
+   "comments": 22,
+   "shares": 145,
    "postedAt": "2026-12-08T10:41:01.000Z",
-   "ageHours": 564,
+   "ageHours": 588,
    "region": "domestic",
    "flags": [
     "ratio"
    ],
-   "ratio": 7.0,
+   "ratio": 7.1,
    "medianX": null,
    "tier": "🔥",
-   "score": 4.9,
+   "score": 5.1,
    "source": "tiktok:공구",
    "isAd": false,
    "adKind": "",
-   "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8eMXC687IVeAQzvguAXQ8Mj4vLgWgAeQDhjAs~tplv-tiktokx-origin.image?dr=9636&x-expires=1798581600&x-signature=j88uMtUpznkQ5Zfiw8VeP2TvKCE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+   "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8eMXC687IVeAQzvguAXQ8Mj4vLgWgAeQDhjAs~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=2QhiOI7t%2FeXHfk0D8g2ebVCR5AM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "firstSeen": "2026-12-28"
   },
   {
@@ -789,7 +818,7 @@
    "comments": 16,
    "shares": 66,
    "postedAt": "2026-11-26T13:12:52.000Z",
-   "ageHours": 849,
+   "ageHours": 873,
    "region": "domestic",
    "flags": [
     "ratio"
@@ -817,7 +846,7 @@
    "comments": 175,
    "shares": 196,
    "postedAt": "2026-12-18T10:31:55.000Z",
-   "ageHours": 324,
+   "ageHours": 348,
    "region": "domestic",
    "flags": [
     "abs",
@@ -846,7 +875,7 @@
    "comments": 44,
    "shares": 226,
    "postedAt": "2026-12-12T02:00:49.000Z",
-   "ageHours": 476,
+   "ageHours": 500,
    "region": "domestic",
    "flags": [
     "abs",
@@ -875,7 +904,7 @@
    "comments": 36,
    "shares": 138,
    "postedAt": "2026-11-05T12:02:38.000Z",
-   "ageHours": 1354,
+   "ageHours": 1378,
    "region": "domestic",
    "flags": [
     "abs",
@@ -904,7 +933,7 @@
    "comments": 27,
    "shares": 227,
    "postedAt": "2026-10-29T14:06:35.000Z",
-   "ageHours": 1520,
+   "ageHours": 1544,
    "region": "domestic",
    "flags": [
     "abs"
@@ -932,7 +961,7 @@
    "comments": 130,
    "shares": 213,
    "postedAt": "2026-11-16T10:24:01.000Z",
-   "ageHours": 1092,
+   "ageHours": 1116,
    "region": "domestic",
    "flags": [
     "abs"
